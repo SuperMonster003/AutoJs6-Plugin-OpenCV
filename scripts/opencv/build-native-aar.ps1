@@ -29,22 +29,22 @@ if ([string]::IsNullOrWhiteSpace($AndroidSdk)) {
 $AndroidSdk = (Resolve-Path -LiteralPath $AndroidSdk).Path
 
 if ([string]::IsNullOrWhiteSpace($WorkDirectory)) {
-    $WorkDirectory = Join-Path $projectDirectory "build\opencv-native-ndk26-ps16k"
+    $WorkDirectory = Join-Path $projectDirectory "build\opencv-native-ndk28-ps16k"
 }
 $WorkDirectory = [System.IO.Path]::GetFullPath($WorkDirectory)
 $sourceDirectory = Join-Path $WorkDirectory "opencv-4.8.0"
 $nativeSdkDirectory = Join-Path $WorkDirectory "native-sdk"
-$ndkDirectory = Join-Path $AndroidSdk "ndk\26.1.10909125"
+$ndkDirectory = Join-Path $AndroidSdk "ndk\28.2.13676358"
 $cmakeBin = Join-Path $AndroidSdk "cmake\3.22.1\bin"
 $expectedTagObject = "53296de62872b5e7d042ddffb49679fbdcca99f6"
 $expectedCommit = "f9a59f2592993d3dcc080e495f4f5e02dd8ec7ef"
 $elfMaxPageSize = 16384
 
 if (-not (Test-Path -LiteralPath (Join-Path $ndkDirectory "source.properties"))) {
-    throw "Android NDK 26.1.10909125 is not installed under $AndroidSdk"
+    throw "Android NDK 28.2.13676358 is not installed under $AndroidSdk"
 }
 $ndkProperties = Get-Content -LiteralPath (Join-Path $ndkDirectory "source.properties") -Raw
-if ($ndkProperties -notmatch '(?m)^Pkg\.Revision\s*=\s*26\.1\.10909125\s*$') {
+if ($ndkProperties -notmatch '(?m)^Pkg\.Revision\s*=\s*28\.2\.13676358\s*$') {
     throw "Unexpected Android NDK revision in $ndkDirectory"
 }
 if (-not (Test-Path -LiteralPath (Join-Path $cmakeBin "cmake.exe"))) {

@@ -5,6 +5,13 @@
   "changelog_label_improvement": "优化",
   "changelog_label_dependency": "依赖",
   "$data": {
+    "v1.1.2": {
+      "released_date": "2026/09/12",
+      "improvement": [
+        "以 NDK r28c (28.2.13676358, Clang 19.0.1) 重新构建 4 个 ABI 的 `libopencv_java4.so`, 保持 16 KB `PT_LOAD` 对齐, 且 RELRO 段末尾之后不再与可写数据共用内存页; provenance 清单, 构建门禁与 README 同步更新为 r28c",
+        "最低宿主版本提升至 build 5280, 该版本起宿主同时接受 r26b 与 r28c 构建的 OpenCV 原生库"
+      ]
+    },
     "v1.1.1": {
       "released_date": "2026/09/11",
       "improvement": [

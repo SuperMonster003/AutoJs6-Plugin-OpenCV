@@ -7,7 +7,7 @@ Le plugin OpenCV (OpenCV Plugin) fournit l'environnement d'exécution natif Open
 3. Écrivez et exécutez vos scripts comme d'habitude: dès qu'un script utilise les API d'image, AutoJs6 charge automatiquement la bibliothèque native OpenCV fournie par le plugin; le code des scripts ne nécessite aucune modification.
 4. Après une mise à jour ou une réinstallation du plugin, quittez complètement puis redémarrez AutoJs6 avant de relancer des scripts d'image, afin que la nouvelle bibliothèque native prenne effet.
 
-Si le plugin n'apparaît pas dans le centre de plugins, mettez d'abord AutoJs6 à jour vers une version récente (build interne 5237 ou ultérieur). Le plugin lui-même prend en charge les appareils sous Android 7.0 (API 24) et versions ultérieures.
+Si le plugin n'apparaît pas dans le centre de plugins, mettez d'abord AutoJs6 à jour vers une version récente (build interne 5280 ou ultérieur). Le plugin lui-même prend en charge les appareils sous Android 7.0 (API 24) et versions ultérieures.
 
 ### Choisir un APK
 
@@ -42,4 +42,4 @@ console.log("OpenCV version: " + Core.getVersionString());
 console.log("Process ABI: " + processAbi);
 ```
 
-En cas de succès, le script affiche `OpenCV version: 4.8.0` et une ABI de processus telle que `arm64-v8a`. Si le chargement échoue, vérifiez dans cet ordre: installez le paquet `universal`, mettez AutoJs6 à jour vers la build interne 5237 ou ultérieure, puis quittez complètement et redémarrez AutoJs6.
+En cas de succès, le script affiche `OpenCV version: 4.8.0` et une ABI de processus telle que `arm64-v8a`. Si le chargement échoue, vérifiez dans cet ordre: installez le paquet `universal`, mettez AutoJs6 à jour vers la build interne 5280 ou ultérieure, puis quittez complètement et redémarrez AutoJs6.

@@ -11,7 +11,7 @@
   "features": [
     "Funciona desde el primer momento: no requiere configuración; AutoJs6 descubre el plugin automáticamente y carga el entorno de ejecución de OpenCV bajo demanda cuando se ejecutan scripts de imágenes.",
     "Cinco variantes de APK: cuatro paquetes de una sola ABI (`arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64`) más un paquete `universal` todo en uno, de modo que cada dispositivo instala solo lo que necesita.",
-    "Compilado desde las fuentes oficiales: las bibliotecas nativas se reconstruyen a partir del código fuente oficial de OpenCV 4.8.0 sin modificar (NDK r26b, API 24), con las entradas de compilación y los hashes por ABI registrados en un manifiesto de provenance que permite una reproducción independiente.",
+    "Compilado desde las fuentes oficiales: las bibliotecas nativas se reconstruyen a partir del código fuente oficial de OpenCV 4.8.0 sin modificar (NDK r28c, API 24), con las entradas de compilación y los hashes por ABI registrados en un manifiesto de provenance que permite una reproducción independiente.",
     "Verificado antes de cargar: el host comprueba la firma del plugin, la versión de OpenCV, la versión del contrato y la huella de la API Java, y rechaza los entornos de ejecución discordantes o manipulados.",
     "Un único entorno de ejecución de C++ por proceso: el plugin no duplica `libc++_shared.so` y comparte la dependencia de todo el proceso proporcionada por el host, lo que evita cierres inesperados causados por la coexistencia de varios entornos de ejecución de C++.",
     "Licencias transparentes: cada APK incluye los textos completos de las licencias de OpenCV y de sus componentes de terceros enlazados estáticamente, resumidos en THIRD_PARTY_NOTICES.md.",

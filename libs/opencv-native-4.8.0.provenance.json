@@ -8,26 +8,26 @@
     "commitSha": "f9a59f2592993d3dcc080e495f4f5e02dd8ec7ef"
   },
   "build": {
-    "androidNdkVersion": "26.1.10909125",
-    "androidNdkRelease": "r26b",
+    "androidNdkVersion": "28.2.13676358",
+    "androidNdkRelease": "r28c",
     "androidMinSdk": 24,
     "cmakeVersion": "3.22.1",
-    "compilerIdent": "Android (10552028, based on r487747d) clang version 17.0.2 (https://android.googlesource.com/toolchain/llvm-project d9f89f4d16663d5012e5c09495f3b30ece3d2362)",
+    "compilerIdent": "Android (13624864, based on r530567e) clang version 19.0.1 (https://android.googlesource.com/toolchain/llvm-project 97a699bf4812a18fb657c2779f5296a4ab2694d2)",
     "stl": "c++_shared",
     "libcxxSharedPackaged": false,
     "elfLoadSegmentAlignmentBytes": 16384
   },
   "artifact": {
     "path": "libs/opencv-native-4.8.0.aar",
-    "sha256": "869e3ee9cf0cbb6e76e8a02dd94cd12e6cd2445e4b6dc662f46ed8f715c8875a",
-    "sizeBytes": 53083575,
+    "sha256": "f760265bbc0bae75f2f906088fee3447eb32d9bc2b4d7ad8fd246923ddc26dd6",
+    "sizeBytes": 52869091,
     "abis": {
       "arm64-v8a": {
-        "sha256": "adb31f4905ac448d5b22faa293fd7d2315bcdab675b374088831fda7517c70ac",
-        "sizeBytes": 20614416,
-        "gnuBuildId": "d4291be287372096fe0190fc976419cf9762bee6",
+        "sha256": "988f653ee309848dae1a57b5bedb32d85c17c6f2ad9b8c7ec1a1bb4c3095d506",
+        "sizeBytes": 20398208,
+        "gnuBuildId": "ad5ef33b3736e3aa79536f0d7f21c7f904704f7a",
         "androidApiLevel": 24,
-        "androidNdkRelease": "r26b",
+        "androidNdkRelease": "r28c",
         "loadSegmentAlignments": [
           16384,
           16384,
@@ -47,11 +47,11 @@
         ]
       },
       "armeabi-v7a": {
-        "sha256": "7e2f2a6761db7b049761e3e4da7ca245d48817f057799e95abf3d5d4ebd79138",
-        "sizeBytes": 14447276,
-        "gnuBuildId": "d4d32058ffa7e713d6d6278c85278cb46bda29fe",
+        "sha256": "7e8f92311f34853a5998eadceaf07ebdc7483a878bbafe90d31276d045ae26ce",
+        "sizeBytes": 14325692,
+        "gnuBuildId": "6a213739760f3bae276a7f05df934e8a1eddd3fd",
         "androidApiLevel": 24,
-        "androidNdkRelease": "r26b",
+        "androidNdkRelease": "r28c",
         "loadSegmentAlignments": [
           16384,
           16384,
@@ -71,11 +71,11 @@
         ]
       },
       "x86": {
-        "sha256": "e5836d2f0d32b381e811eb653b6234b2b175b989ecde63aa3dadfa456e37d8fc",
-        "sizeBytes": 40731576,
-        "gnuBuildId": "67ce62644d77181faf7aa591c6c017b7bb1e7a6a",
+        "sha256": "86414781d9b32628535a6516c68b198eef325aa89080ddf4d9fd65bb89aff972",
+        "sizeBytes": 39010608,
+        "gnuBuildId": "8f9ca09dcd6b6f8e2538fa664ffa57cb97441846",
         "androidApiLevel": 24,
-        "androidNdkRelease": "r26b",
+        "androidNdkRelease": "r28c",
         "loadSegmentAlignments": [
           16384,
           16384,
@@ -95,11 +95,11 @@
         ]
       },
       "x86_64": {
-        "sha256": "33fce612532940b72721c618e5b3a0d979b0138a6f32dac412c41ce09411ab22",
-        "sizeBytes": 53335872,
-        "gnuBuildId": "3ab87523203221bbaf0f20915b79945f558db722",
+        "sha256": "f9a66c2fec379e14757b11aa4220e67205c2e4d917b4dfffe7c6f99ba2623c6e",
+        "sizeBytes": 53221968,
+        "gnuBuildId": "6b5d52f25f49ea71a37c1c80cfcc6a9dcb47fc88",
         "androidApiLevel": 24,
-        "androidNdkRelease": "r26b",
+        "androidNdkRelease": "r28c",
         "loadSegmentAlignments": [
           16384,
           16384,

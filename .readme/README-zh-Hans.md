@@ -51,7 +51,7 @@ OpenCV 插件 (OpenCV Plugin) 为 AutoJs6 提供图像处理所需的 OpenCV 4.8
 
 - 开箱即用: 安装后无需任何配置, AutoJs6 自动发现插件并在运行图像脚本时按需加载 OpenCV 运行时.
 - 五种安装包: 提供 `arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64` 四种单架构包与包含全部架构的 `universal` 包, 按设备按需选择, 体积可控.
-- 官方源码构建: 原生库从未经修改的 OpenCV 4.8.0 官方源码定点重建 (NDK r26b, API 24), 构建输入与逐 ABI 哈希完整记录在 provenance 清单中, 可复现可比对.
+- 官方源码构建: 原生库从未经修改的 OpenCV 4.8.0 官方源码定点重建 (NDK r28c, API 24), 构建输入与逐 ABI 哈希完整记录在 provenance 清单中, 可复现可比对.
 - 加载前多重核验: 宿主会先校验插件签名, OpenCV 版本, 契约版本与 Java API 指纹, 全部通过才加载原生库, 拒绝不匹配或被篡改的运行时.
 - 进程内单一 C++ 运行时: 插件不重复打包 `libc++_shared.so`, 与宿主共享同一份进程级依赖, 避免多份 C++ 运行时共存引发的崩溃.
 - 许可透明: 每个安装包内置 OpenCV 及其静态第三方组件的完整许可原文, 并附汇总说明 THIRD_PARTY_NOTICES.md.
@@ -68,12 +68,12 @@ OpenCV 插件 (OpenCV Plugin) 为 AutoJs6 提供图像处理所需的 OpenCV 4.8
 3. 像平时一样编写和运行脚本: 脚本用到图像 API 时, AutoJs6 会自动加载插件提供的 OpenCV 原生库, 脚本代码无需任何改动.
 4. 更新或重装插件后, 先完全退出并重启 AutoJs6, 再继续运行图像相关脚本, 以确保新版本原生库生效.
 
-> 若插件中心未显示该插件, 请先将 AutoJs6 升级到较新版本 (内部版本号 5237 及以上). 插件自身支持 Android 7.0 (API 24) 及以上的设备.
+> 若插件中心未显示该插件, 请先将 AutoJs6 升级到较新版本 (内部版本号 5280 及以上). 插件自身支持 Android 7.0 (API 24) 及以上的设备.
 
 <p align="center">
-  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="AutoJs6 插件中心已识别 OpenCV 1.1.1, 且开关处于启用状态." width="480" />
+  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="AutoJs6 插件中心已识别 OpenCV 1.1.2, 且开关处于启用状态." width="480" />
 </p>
-<p align="center"><sub>AutoJs6 插件中心已识别 OpenCV 1.1.1, 且开关处于启用状态.</sub></p>
+<p align="center"><sub>AutoJs6 插件中心已识别 OpenCV 1.1.2, 且开关处于启用状态.</sub></p>
 
 ******
 
@@ -116,7 +116,7 @@ console.log("OpenCV version: " + Core.getVersionString());
 console.log("Process ABI: " + processAbi);
 ```
 
-成功时会输出 `OpenCV version: 4.8.0` 与 `arm64-v8a` 等进程 ABI. 若加载失败, 请依次排查: 换装 `universal` 包, 将 AutoJs6 升级到内部版本号 5237 或更高版本, 最后完全退出并重启 AutoJs6.
+成功时会输出 `OpenCV version: 4.8.0` 与 `arm64-v8a` 等进程 ABI. 若加载失败, 请依次排查: 换装 `universal` 包, 将 AutoJs6 升级到内部版本号 5280 或更高版本, 最后完全退出并重启 AutoJs6.
 
 ******
 
@@ -138,7 +138,7 @@ console.log("Process ABI: " + processAbi);
 
 #### 提示宿主版本过低或插件不兼容, 怎么办?
 
-本插件要求 AutoJs6 内部版本号达到 5237 及以上, 请先升级 AutoJs6. 宿主在加载前会校验契约版本与 Java API 指纹, 两端不匹配时会直接拒绝加载, 而不是带着隐患运行.
+本插件要求 AutoJs6 内部版本号达到 5280 及以上, 请先升级 AutoJs6. 宿主在加载前会校验契约版本与 Java API 指纹, 两端不匹配时会直接拒绝加载, 而不是带着隐患运行.
 
 #### 插件已安装, 图像功能仍不可用, 可能是什么原因?
 
@@ -182,9 +182,9 @@ plugin id: opencv
 engine: opencv
 variant: 4.8.0
 contract version: 2
-minimum host build: 5237
+minimum host build: 5280
 native library: libopencv_java4.so
-native ndk version: 26.1.10909125
+native ndk version: 28.2.13676358
 java api sha-256: 340976552fda3cce525021f0b072427cabf0aa1c786fb80cfc4a3a8105d90b3f
 ```
 
@@ -208,6 +208,13 @@ java api sha-256: 340976552fda3cce525021f0b072427cabf0aa1c786fb80cfc4a3a8105d90b
 
 ******
 
+#### v1.1.2
+
+_2026/09/12_
+
+- `优化` 以 NDK r28c (28.2.13676358, Clang 19.0.1) 重新构建 4 个 ABI 的 `libopencv_java4.so`, 保持 16 KB `PT_LOAD` 对齐, 且 RELRO 段末尾之后不再与可写数据共用内存页; provenance 清单, 构建门禁与 README 同步更新为 r28c
+- `优化` 最低宿主版本提升至 build 5280, 该版本起宿主同时接受 r26b 与 r28c 构建的 OpenCV 原生库
+
 #### v1.1.1
 
 _2026/09/11_
@@ -222,18 +229,6 @@ _2026/08/31_
 - `修复` 以 16 KB `PT_LOAD` 对齐重新构建 4 个 ABI 的原生库并加入发布门禁, 使 OpenCV 可在 16 KB page-size Android 设备上加载, 同时保持对 4 KB 设备的兼容
 - `优化` 扩充插件中心说明与 10 语言 README: 加入真实启用状态截图和可直接运行的自检脚本, 输出 OpenCV 版本与当前进程 ABI
 - `优化` 增强支持 ABI 的识别逻辑: 覆盖 universal, 单架构与 split 安装, 并能在 APK 路径缺失或损坏时继续扫描或使用已提取原生库回退
-
-#### v1.0.0
-
-_2026/07/22_
-
-- `新增` 首个正式版本: 为 AutoJs6 的图像 API 提供 OpenCV 4.8.0 原生运行时, 宿主保留脚本调用的 OpenCV Java API, 插件携带与之精确匹配的 `libopencv_java4.so`
-- `新增` 支持被 AutoJs6 自动发现与兼容性协商: 通过 `org.autojs.plugin.INFO` 与 `org.autojs.plugin.OPENCV` action (`opencv-runtime` category) 向宿主提供版本, 契约与指纹等元数据
-- `新增` 提供 `arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64` 四种单架构安装包与包含全部架构的 `universal` 包, 并按安装包实际内容动态上报支持的架构
-- `新增` 插件信息, 使用说明, README 与更新日志覆盖 10 种语言: 简体中文, 香港繁体, 台湾繁体, 英语, 法语, 西班牙语, 日语, 韩语, 俄语与阿拉伯语
-- `新增` 内置构建门禁: 校验原生库清单, ELF 架构, payload 哈希, Java API 指纹, 重复 OpenCV Java 类与许可资源, 发布构建还要求配置受信任的签名身份
-- `新增` 每个安装包内置 OpenCV 4.8.0 及其静态第三方组件的完整许可原文; `libc++_shared.so` 由兼容的 AutoJs6 宿主统一提供并预加载, 插件不重复打包
-- `修复` 改用 Android NDK 26 (API 24) 从官方源码重建 OpenCV 4.8.0 原生库, 使插件与宿主共用同源 C++ 运行时, 修复异常跨越不兼容运行时边界导致 AutoJs6 崩溃的问题
 
 ##### 更多发行历史可参阅
 

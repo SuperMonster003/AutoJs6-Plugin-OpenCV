@@ -4,6 +4,13 @@
 
 ******
 
+# v1.1.2
+
+###### 2026/09/12
+
+* `Mejora` Se reconstruyeron los 4 binarios `libopencv_java4.so` (uno por ABI) con NDK r28c (28.2.13676358, Clang 19.0.1), manteniendo la alineación `PT_LOAD` de 16 KB y un diseño RELRO que ya no comparte páginas con datos escribibles; el manifiesto de provenance, la verificación de compilación y el README fijan ahora r28c
+* `Mejora` La versión mínima del host sube al build 5280, el primero que acepta bibliotecas nativas de OpenCV compiladas tanto con r26b como con r28c
+
 # v1.1.1
 
 ###### 2026/09/11

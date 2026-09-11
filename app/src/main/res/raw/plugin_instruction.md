@@ -7,7 +7,7 @@ The OpenCV Plugin supplies the OpenCV 4.8.0 native runtime that powers image pro
 3. Write and run scripts as usual: whenever a script uses image APIs, AutoJs6 loads the OpenCV native library from the plugin automatically; script code needs no changes.
 4. After updating or reinstalling the plugin, fully exit and restart AutoJs6 before running image scripts again so the new native library takes effect.
 
-If the plugin does not show up in the plugin center, upgrade AutoJs6 to a recent version first (internal build 5237 or above). The plugin itself supports devices running Android 7.0 (API 24) and above.
+If the plugin does not show up in the plugin center, upgrade AutoJs6 to a recent version first (internal build 5280 or above). The plugin itself supports devices running Android 7.0 (API 24) and above.
 
 ### Choosing an APK
 
@@ -42,4 +42,4 @@ console.log("OpenCV version: " + Core.getVersionString());
 console.log("Process ABI: " + processAbi);
 ```
 
-Success prints `OpenCV version: 4.8.0` and a process ABI such as `arm64-v8a`. If loading fails, check these in order: install the `universal` package, update AutoJs6 to internal build 5237 or newer, then fully exit and restart AutoJs6.
+Success prints `OpenCV version: 4.8.0` and a process ABI such as `arm64-v8a`. If loading fails, check these in order: install the `universal` package, update AutoJs6 to internal build 5280 or newer, then fully exit and restart AutoJs6.

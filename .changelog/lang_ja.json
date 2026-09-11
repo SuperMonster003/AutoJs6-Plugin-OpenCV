@@ -5,6 +5,13 @@
   "changelog_label_improvement": "改善",
   "changelog_label_dependency": "依存関係",
   "$data": {
+    "v1.1.2": {
+      "released_date": "2026/09/12",
+      "improvement": [
+        "4 つの ABI の `libopencv_java4.so` を NDK r28c (28.2.13676358, Clang 19.0.1) で再ビルドし, 16 KB の `PT_LOAD` アラインメントを維持しつつ RELRO 末尾以降が書き込み可能データとページを共有しないレイアウトに変更; provenance マニフェスト, ビルドゲート, README も r28c に更新",
+        "最低ホストバージョンを build 5280 に引き上げ (r26b と r28c の両方でビルドされた OpenCV ネイティブライブラリを受け入れる最初のホストビルド)"
+      ]
+    },
     "v1.1.1": {
       "released_date": "2026/09/11",
       "improvement": [

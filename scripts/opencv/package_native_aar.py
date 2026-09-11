@@ -18,7 +18,7 @@ LIBRARY_NAME = "libopencv_java4.so"
 OPENCV_VERSION = "4.8.0"
 OPENCV_TAG_OBJECT = "53296de62872b5e7d042ddffb49679fbdcca99f6"
 OPENCV_COMMIT = "f9a59f2592993d3dcc080e495f4f5e02dd8ec7ef"
-NDK_VERSION = "26.1.10909125"
+NDK_VERSION = "28.2.13676358"
 MIN_SDK = 24
 MIN_LOAD_SEGMENT_ALIGNMENT = 16 * 1024
 
@@ -77,8 +77,8 @@ def inspect_library(readelf: Path, library: Path) -> dict[str, str | int | list[
     ndk_release = ident[4:68].split(b"\0", 1)[0].decode("ascii")
     if api_level != MIN_SDK:
         raise RuntimeError(f"Expected Android API {MIN_SDK} in {library}, got {api_level}")
-    if ndk_release != "r26b":
-        raise RuntimeError(f"Expected an r26b Android ident in {library}, got {ndk_release}")
+    if ndk_release != "r28c":
+        raise RuntimeError(f"Expected an r28c Android ident in {library}, got {ndk_release}")
     build_id_match = re.search(r"Build ID:\s*([0-9a-f]+)", notes, flags=re.IGNORECASE)
     if build_id_match is None:
         raise RuntimeError(f"GNU build ID is missing from {library}")
@@ -132,7 +132,7 @@ def main() -> None:
         raise RuntimeError(f"llvm-readelf is missing: {readelf}")
     clang = readelf.with_name("clang.exe")
     compiler_ident = command_output(clang, "--version").splitlines()[0]
-    if "Android (10552028, based on r487747d) clang version 17.0.2" not in compiler_ident:
+    if "Android (13624864, based on r530567e) clang version 19.0.1" not in compiler_ident:
         raise RuntimeError(f"Unexpected Android NDK compiler: {compiler_ident}")
 
     libraries: dict[str, Path] = {}

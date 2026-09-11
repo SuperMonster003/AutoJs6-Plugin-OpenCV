@@ -51,7 +51,7 @@ OpenCV 外掛 (OpenCV Plugin) 為 AutoJs6 提供影像處理所需的 OpenCV 4.8
 
 - 開箱即用: 安裝後無需任何設定, AutoJs6 會自動發現外掛並在執行影像腳本時視需要載入 OpenCV 執行環境.
 - 五種安裝套件: 提供 `arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64` 四種單一架構套件與包含全部架構的 `universal` 套件, 依裝置需求選擇, 體積可控.
-- 官方原始碼建置: 原生程式庫從未經修改的 OpenCV 4.8.0 官方原始碼定點重建 (NDK r26b, API 24), 建置輸入與逐 ABI 雜湊完整記錄在 provenance 清單中, 可重現可比對.
+- 官方原始碼建置: 原生程式庫從未經修改的 OpenCV 4.8.0 官方原始碼定點重建 (NDK r28c, API 24), 建置輸入與逐 ABI 雜湊完整記錄在 provenance 清單中, 可重現可比對.
 - 載入前多重驗證: 主程式會先驗證外掛簽章, OpenCV 版本, 契約版本與 Java API 指紋, 全部通過才載入原生程式庫, 拒絕不相符或被竄改的執行環境.
 - 處理程序內單一 C++ 執行環境: 外掛不重複打包 `libc++_shared.so`, 與主程式共享同一份處理程序層級相依性, 避免多份 C++ 執行環境並存引發的當機.
 - 授權透明: 每個安裝套件內建 OpenCV 及其靜態第三方元件的完整授權原文, 並附彙整說明 THIRD_PARTY_NOTICES.md.
@@ -68,12 +68,12 @@ OpenCV 外掛 (OpenCV Plugin) 為 AutoJs6 提供影像處理所需的 OpenCV 4.8
 3. 像平時一樣編寫和執行腳本: 腳本用到影像 API 時, AutoJs6 會自動載入外掛提供的 OpenCV 原生程式庫, 腳本程式碼無需任何改動.
 4. 更新或重新安裝外掛後, 先完全退出並重新啟動 AutoJs6, 再繼續執行影像相關腳本, 以確保新版本原生程式庫生效.
 
-> 若外掛中心未顯示該外掛, 請先將 AutoJs6 升級到較新版本 (內部版本號 5237 及以上). 外掛自身支援 Android 7.0 (API 24) 及以上的裝置.
+> 若外掛中心未顯示該外掛, 請先將 AutoJs6 升級到較新版本 (內部版本號 5280 及以上). 外掛自身支援 Android 7.0 (API 24) 及以上的裝置.
 
 <p align="center">
-  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="AutoJs6 外掛中心已識別 OpenCV 1.1.1, 且開關處於啟用狀態." width="480" />
+  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="AutoJs6 外掛中心已識別 OpenCV 1.1.2, 且開關處於啟用狀態." width="480" />
 </p>
-<p align="center"><sub>AutoJs6 外掛中心已識別 OpenCV 1.1.1, 且開關處於啟用狀態.</sub></p>
+<p align="center"><sub>AutoJs6 外掛中心已識別 OpenCV 1.1.2, 且開關處於啟用狀態.</sub></p>
 
 ******
 
@@ -116,7 +116,7 @@ console.log("OpenCV version: " + Core.getVersionString());
 console.log("Process ABI: " + processAbi);
 ```
 
-成功時會輸出 `OpenCV version: 4.8.0` 與 `arm64-v8a` 等處理程序 ABI. 若載入失敗, 請依序排查: 改裝 `universal` 套件, 將 AutoJs6 更新到內部版本號 5237 或更新版本, 最後完全結束並重新啟動 AutoJs6.
+成功時會輸出 `OpenCV version: 4.8.0` 與 `arm64-v8a` 等處理程序 ABI. 若載入失敗, 請依序排查: 改裝 `universal` 套件, 將 AutoJs6 更新到內部版本號 5280 或更新版本, 最後完全結束並重新啟動 AutoJs6.
 
 ******
 
@@ -138,7 +138,7 @@ console.log("Process ABI: " + processAbi);
 
 #### 提示主程式版本過低或外掛不相容, 怎麼辦?
 
-本外掛要求 AutoJs6 內部版本號達到 5237 及以上, 請先升級 AutoJs6. 主程式在載入前會驗證契約版本與 Java API 指紋, 兩端不相符時會直接拒絕載入, 而不是帶著隱患執行.
+本外掛要求 AutoJs6 內部版本號達到 5280 及以上, 請先升級 AutoJs6. 主程式在載入前會驗證契約版本與 Java API 指紋, 兩端不相符時會直接拒絕載入, 而不是帶著隱患執行.
 
 #### 外掛已安裝, 影像功能仍不可用, 可能是什麼原因?
 
@@ -182,9 +182,9 @@ plugin id: opencv
 engine: opencv
 variant: 4.8.0
 contract version: 2
-minimum host build: 5237
+minimum host build: 5280
 native library: libopencv_java4.so
-native ndk version: 26.1.10909125
+native ndk version: 28.2.13676358
 java api sha-256: 340976552fda3cce525021f0b072427cabf0aa1c786fb80cfc4a3a8105d90b3f
 ```
 
@@ -208,6 +208,13 @@ java api sha-256: 340976552fda3cce525021f0b072427cabf0aa1c786fb80cfc4a3a8105d90b
 
 ******
 
+#### v1.1.2
+
+_2026/09/12_
+
+- `改善` 以 NDK r28c (28.2.13676358, Clang 19.0.1) 重新建置 4 個 ABI 的 `libopencv_java4.so`, 保持 16 KB `PT_LOAD` 對齊, 且 RELRO 區段末尾之後不再與可寫資料共用記憶體頁; provenance 清單, 建置門禁與 README 同步更新為 r28c
+- `改善` 最低宿主版本提升至 build 5280, 該版本起宿主同時接受 r26b 與 r28c 建置的 OpenCV 原生程式庫
+
 #### v1.1.1
 
 _2026/09/11_
@@ -222,18 +229,6 @@ _2026/08/31_
 - `修正` 以 16 KB `PT_LOAD` 對齊重新建置 4 個 ABI 的原生程式庫並加入發行門檻, 使 OpenCV 可在 16 KB page-size Android 裝置上載入, 同時維持對 4 KB 裝置的相容性
 - `改善` 擴充外掛中心說明與 10 種語言 README: 加入實際啟用狀態截圖和可直接執行的自我檢查腳本, 輸出 OpenCV 版本與目前行程 ABI
 - `改善` 強化支援 ABI 的辨識邏輯: 涵蓋 universal, 單一架構與 split 安裝, 並能在 APK 路徑遺失或損壞時繼續掃描或使用已擷取原生程式庫備援
-
-#### v1.0.0
-
-_2026/07/22_
-
-- `新增` 首個正式版本: 為 AutoJs6 的影像 API 提供 OpenCV 4.8.0 原生執行環境, 主程式保留腳本呼叫的 OpenCV Java API, 外掛攜帶與之精確相符的 `libopencv_java4.so`
-- `新增` 支援被 AutoJs6 自動發現與相容性協商: 透過 `org.autojs.plugin.INFO` 與 `org.autojs.plugin.OPENCV` action (`opencv-runtime` category) 向主程式提供版本, 契約與指紋等中繼資料
-- `新增` 提供 `arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64` 四種單一架構安裝套件與包含全部架構的 `universal` 套件, 並依安裝套件實際內容動態回報支援的架構
-- `新增` 外掛資訊, 使用說明, README 與更新記錄涵蓋 10 種語言: 簡體中文, 香港繁體, 台灣繁體, 英文, 法文, 西班牙文, 日文, 韓文, 俄文與阿拉伯文
-- `新增` 內建建置門禁: 驗證原生程式庫清單, ELF 架構, payload 雜湊, Java API 指紋, 重複 OpenCV Java 類別與授權資源, 發布建置還要求設定受信任的簽章身分
-- `新增` 每個安裝套件內建 OpenCV 4.8.0 及其靜態第三方元件的完整授權原文; `libc++_shared.so` 由相容的 AutoJs6 主程式統一提供並預先載入, 外掛不重複打包
-- `修正` 改用 Android NDK 26 (API 24) 從官方原始碼重建 OpenCV 4.8.0 原生程式庫, 使外掛與主程式共用同源 C++ 執行環境, 修正例外跨越不相容執行環境邊界導致 AutoJs6 當機的問題
 
 ##### 更多發行記錄可參閱
 

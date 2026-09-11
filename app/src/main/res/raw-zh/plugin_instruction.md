@@ -7,7 +7,7 @@ OpenCV 插件 (OpenCV Plugin) 为 AutoJs6 提供图像处理所需的 OpenCV 4.8
 3. 像平时一样编写和运行脚本: 脚本用到图像 API 时, AutoJs6 会自动加载插件提供的 OpenCV 原生库, 脚本代码无需任何改动.
 4. 更新或重装插件后, 先完全退出并重启 AutoJs6, 再继续运行图像相关脚本, 以确保新版本原生库生效.
 
-若插件中心未显示该插件, 请先将 AutoJs6 升级到较新版本 (内部版本号 5237 及以上). 插件自身支持 Android 7.0 (API 24) 及以上的设备.
+若插件中心未显示该插件, 请先将 AutoJs6 升级到较新版本 (内部版本号 5280 及以上). 插件自身支持 Android 7.0 (API 24) 及以上的设备.
 
 ### 如何选择安装包
 
@@ -42,4 +42,4 @@ console.log("OpenCV version: " + Core.getVersionString());
 console.log("Process ABI: " + processAbi);
 ```
 
-成功时会输出 `OpenCV version: 4.8.0` 与 `arm64-v8a` 等进程 ABI. 若加载失败, 请依次排查: 换装 `universal` 包, 将 AutoJs6 升级到内部版本号 5237 或更高版本, 最后完全退出并重启 AutoJs6.
+成功时会输出 `OpenCV version: 4.8.0` 与 `arm64-v8a` 等进程 ABI. 若加载失败, 请依次排查: 换装 `universal` 包, 将 AutoJs6 升级到内部版本号 5280 或更高版本, 最后完全退出并重启 AutoJs6.

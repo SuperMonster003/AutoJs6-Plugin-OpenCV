@@ -7,7 +7,7 @@ OpenCV 外掛 (OpenCV Plugin) 為 AutoJs6 提供影像處理所需的 OpenCV 4.8
 3. 像平時一樣編寫和執行腳本: 腳本用到影像 API 時, AutoJs6 會自動載入外掛提供的 OpenCV 原生程式庫, 腳本程式碼無需任何改動.
 4. 更新或重新安裝外掛後, 先完全退出並重新啟動 AutoJs6, 再繼續執行影像相關腳本, 以確保新版本原生程式庫生效.
 
-若外掛中心未顯示該外掛, 請先將 AutoJs6 升級到較新版本 (內部版本號 5237 及以上). 外掛自身支援 Android 7.0 (API 24) 及以上的裝置.
+若外掛中心未顯示該外掛, 請先將 AutoJs6 升級到較新版本 (內部版本號 5280 及以上). 外掛自身支援 Android 7.0 (API 24) 及以上的裝置.
 
 ### 如何選擇安裝套件
 
@@ -42,4 +42,4 @@ console.log("OpenCV version: " + Core.getVersionString());
 console.log("Process ABI: " + processAbi);
 ```
 
-成功時會輸出 `OpenCV version: 4.8.0` 與 `arm64-v8a` 等處理程序 ABI. 若載入失敗, 請依序排查: 改裝 `universal` 套件, 將 AutoJs6 更新到內部版本號 5237 或更新版本, 最後完全結束並重新啟動 AutoJs6.
+成功時會輸出 `OpenCV version: 4.8.0` 與 `arm64-v8a` 等處理程序 ABI. 若載入失敗, 請依序排查: 改裝 `universal` 套件, 將 AutoJs6 更新到內部版本號 5280 或更新版本, 最後完全結束並重新啟動 AutoJs6.

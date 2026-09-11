@@ -51,7 +51,7 @@ OpenCV 플러그인 (OpenCV Plugin)은 AutoJs6의 이미지 처리에 필요한 
 
 - 설치 즉시 사용: 설치 후 어떤 설정도 필요 없으며, AutoJs6가 플러그인을 자동으로 발견하고 이미지 스크립트를 실행할 때 필요에 따라 OpenCV 런타임을 로드합니다.
 - 다섯 가지 설치 패키지: `arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64` 네 가지 단일 아키텍처 패키지와 모든 아키텍처를 포함한 `universal` 패키지를 제공하여, 기기에 맞게 필요한 것만 선택할 수 있고 용량도 조절할 수 있습니다.
-- 공식 소스 빌드: 네이티브 라이브러리는 수정되지 않은 OpenCV 4.8.0 공식 소스에서 고정된 조건으로 재빌드되며 (NDK r26b, API 24), 빌드 입력과 ABI별 해시가 provenance 매니페스트에 완전하게 기록되어 재현과 대조가 가능합니다.
+- 공식 소스 빌드: 네이티브 라이브러리는 수정되지 않은 OpenCV 4.8.0 공식 소스에서 고정된 조건으로 재빌드되며 (NDK r28c, API 24), 빌드 입력과 ABI별 해시가 provenance 매니페스트에 완전하게 기록되어 재현과 대조가 가능합니다.
 - 로드 전 다중 검증: 호스트는 먼저 플러그인 서명, OpenCV 버전, 계약 버전, Java API 지문을 검증하고 모두 통과해야만 네이티브 라이브러리를 로드하며, 일치하지 않거나 변조된 런타임은 거부합니다.
 - 프로세스 내 단일 C++ 런타임: 플러그인은 `libc++_shared.so`를 중복 패키징하지 않고 호스트가 제공하는 프로세스 수준 종속성을 공유하여, 여러 C++ 런타임이 공존해 일으키는 비정상 종료를 방지합니다.
 - 투명한 라이선스: 각 설치 패키지에 OpenCV와 정적으로 연결된 타사 구성 요소의 전체 라이선스 원문을 내장하고, 요약 문서인 THIRD_PARTY_NOTICES.md를 함께 수록합니다.
@@ -68,12 +68,12 @@ OpenCV 플러그인 (OpenCV Plugin)은 AutoJs6의 이미지 처리에 필요한 
 3. 평소처럼 스크립트를 작성하고 실행합니다: 스크립트가 이미지 API를 사용하면 AutoJs6가 플러그인이 제공하는 OpenCV 네이티브 라이브러리를 자동으로 로드하므로, 스크립트 코드를 전혀 수정할 필요가 없습니다.
 4. 플러그인을 업데이트하거나 다시 설치한 후에는 먼저 AutoJs6를 완전히 종료했다가 다시 시작한 다음 이미지 관련 스크립트를 실행하여, 새 버전의 네이티브 라이브러리가 적용되도록 하십시오.
 
-> 플러그인 센터에 이 플러그인이 보이지 않으면 먼저 AutoJs6를 최신 버전 (내부 버전 코드 5237 이상)으로 업데이트하십시오. 플러그인 자체는 Android 7.0 (API 24) 이상 기기를 지원합니다.
+> 플러그인 센터에 이 플러그인이 보이지 않으면 먼저 AutoJs6를 최신 버전 (내부 버전 코드 5280 이상)으로 업데이트하십시오. 플러그인 자체는 Android 7.0 (API 24) 이상 기기를 지원합니다.
 
 <p align="center">
-  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="AutoJs6 플러그인 센터가 OpenCV 1.1.1을 인식하고 활성화된 상태로 표시합니다." width="480" />
+  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="AutoJs6 플러그인 센터가 OpenCV 1.1.2을 인식하고 활성화된 상태로 표시합니다." width="480" />
 </p>
-<p align="center"><sub>AutoJs6 플러그인 센터가 OpenCV 1.1.1을 인식하고 활성화된 상태로 표시합니다.</sub></p>
+<p align="center"><sub>AutoJs6 플러그인 센터가 OpenCV 1.1.2을 인식하고 활성화된 상태로 표시합니다.</sub></p>
 
 ******
 
@@ -116,7 +116,7 @@ console.log("OpenCV version: " + Core.getVersionString());
 console.log("Process ABI: " + processAbi);
 ```
 
-성공하면 `OpenCV version: 4.8.0`과 `arm64-v8a` 같은 프로세스 ABI가 출력됩니다. 로드에 실패하면 `universal` 패키지 설치, AutoJs6 내부 빌드 5237 이상으로 업데이트, AutoJs6 완전 종료 후 재시작 순서로 확인하십시오.
+성공하면 `OpenCV version: 4.8.0`과 `arm64-v8a` 같은 프로세스 ABI가 출력됩니다. 로드에 실패하면 `universal` 패키지 설치, AutoJs6 내부 빌드 5280 이상으로 업데이트, AutoJs6 완전 종료 후 재시작 순서로 확인하십시오.
 
 ******
 
@@ -138,7 +138,7 @@ AutoJs6의 플러그인 센터를 열어 `OpenCV` 플러그인이 보이면 호�
 
 #### 호스트 버전이 너무 낮거나 플러그인이 호환되지 않는다고 표시되면 어떻게 하나요?
 
-이 플러그인은 AutoJs6 내부 버전 코드 5237 이상을 요구하므로 먼저 AutoJs6를 업그레이드하십시오. 호스트는 로드 전에 계약 버전과 Java API 지문을 검증하며, 양쪽이 일치하지 않으면 위험을 안은 채 실행하는 대신 로드를 바로 거부합니다.
+이 플러그인은 AutoJs6 내부 버전 코드 5280 이상을 요구하므로 먼저 AutoJs6를 업그레이드하십시오. 호스트는 로드 전에 계약 버전과 Java API 지문을 검증하며, 양쪽이 일치하지 않으면 위험을 안은 채 실행하는 대신 로드를 바로 거부합니다.
 
 #### 플러그인을 설치했는데도 이미지 기능을 사용할 수 없다면 무엇이 원인일까요?
 
@@ -182,9 +182,9 @@ plugin id: opencv
 engine: opencv
 variant: 4.8.0
 contract version: 2
-minimum host build: 5237
+minimum host build: 5280
 native library: libopencv_java4.so
-native ndk version: 26.1.10909125
+native ndk version: 28.2.13676358
 java api sha-256: 340976552fda3cce525021f0b072427cabf0aa1c786fb80cfc4a3a8105d90b3f
 ```
 
@@ -208,6 +208,13 @@ java api sha-256: 340976552fda3cce525021f0b072427cabf0aa1c786fb80cfc4a3a8105d90b
 
 ******
 
+#### v1.1.2
+
+_2026/09/12_
+
+- `개선` 4개 ABI의 `libopencv_java4.so`를 NDK r28c (28.2.13676358, Clang 19.0.1)로 다시 빌드하여 16 KB `PT_LOAD` 정렬을 유지하고 RELRO 끝 이후가 쓰기 가능한 데이터와 페이지를 공유하지 않도록 변경; provenance 매니페스트, 빌드 게이트, README를 r28c로 갱신
+- `개선` 최소 호스트 버전을 build 5280으로 상향 (r26b와 r28c로 빌드된 OpenCV 네이티브 라이브러리를 모두 허용하는 첫 호스트 빌드)
+
 #### v1.1.1
 
 _2026/09/11_
@@ -222,18 +229,6 @@ _2026/08/31_
 - `수정` 4개 ABI 네이티브 라이브러리를 16 KB `PT_LOAD` 정렬로 다시 빌드하고 릴리스 검증을 추가하여 4 KB 기기 호환성을 유지하면서 16 KB page-size Android 기기에서 OpenCV를 로드할 수 있게 했습니다
 - `개선` 플러그인 센터 안내와 10개 언어 README에 실제 활성화 상태 스크린샷과 OpenCV 버전 및 프로세스 ABI를 출력하는 실행 가능한 자체 점검 스크립트를 추가했습니다
 - `개선` 지원 ABI 감지를 universal, 단일 ABI, split 설치까지 확장하고 APK 경로가 없거나 손상되어도 스캔을 계속하거나 추출된 네이티브 라이브러리로 대체할 수 있게 했습니다
-
-#### v1.0.0
-
-_2026/07/22_
-
-- `기능` 첫 정식 릴리스: AutoJs6의 이미지 API를 위해 OpenCV 4.8.0 네이티브 런타임을 제공. 호스트는 스크립트가 호출하는 OpenCV Java API를 유지하고, 플러그인은 이에 정확히 일치하는 `libopencv_java4.so`를 포함
-- `기능` AutoJs6의 자동 발견과 호환성 협상을 지원: `org.autojs.plugin.INFO` 및 `org.autojs.plugin.OPENCV` action (`opencv-runtime` category)을 통해 버전, 계약, 지문 등의 메타데이터를 호스트에 제공
-- `기능` `arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64` 네 가지 단일 아키텍처 설치 패키지와 모든 아키텍처를 포함한 `universal` 패키지를 제공하고, 설치 패키지의 실제 내용에 따라 지원 아키텍처를 동적으로 보고
-- `기능` 플러그인 정보, 사용 설명, README 및 CHANGELOG가 10개 언어를 지원: 간체 중국어, 홍콩 번체, 대만 번체, 영어, 프랑스어, 스페인어, 일본어, 한국어, 러시아어 및 아랍어
-- `기능` 빌드 게이트 내장: 네이티브 라이브러리 목록, ELF 아키텍처, payload 해시, Java API 지문, 중복 OpenCV Java 클래스 및 라이선스 애셋을 검증하며, 게시용 빌드에는 신뢰할 수 있는 서명 ID 설정도 요구
-- `기능` 각 설치 패키지에 OpenCV 4.8.0과 정적으로 연결된 타사 구성 요소의 전체 라이선스 원문을 내장. `libc++_shared.so`는 호환되는 AutoJs6 호스트가 일괄 제공하고 미리 로드하며, 플러그인은 중복 패키징하지 않음
-- `수정` Android NDK 26 (API 24)으로 공식 소스에서 OpenCV 4.8.0 네이티브 라이브러리를 재빌드해 플러그인과 호스트가 같은 계열의 C++ 런타임을 공유하도록 하여, 예외가 호환되지 않는 런타임 경계를 넘어 AutoJs6를 비정상 종료시키는 문제를 수정
 
 ##### 더 많은 릴리스 기록
 

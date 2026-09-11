@@ -51,7 +51,7 @@ Le plugin suit une répartition des rôles privilégiant la compatibilité: l'h�
 
 - Prêt à l'emploi: aucune configuration requise; AutoJs6 découvre automatiquement le plugin et charge l'environnement d'exécution OpenCV à la demande lors de l'exécution des scripts d'image.
 - Cinq variantes d'APK: quatre paquets à ABI unique (`arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64`) plus un paquet `universal` tout-en-un, afin que chaque appareil n'installe que le nécessaire.
-- Compilation depuis les sources officielles: les bibliothèques natives sont reconstruites à partir du code source officiel OpenCV 4.8.0 non modifié (NDK r26b, API 24), avec les entrées de compilation et les hachages par ABI consignés dans un manifeste de provenance, permettant une reproduction indépendante.
+- Compilation depuis les sources officielles: les bibliothèques natives sont reconstruites à partir du code source officiel OpenCV 4.8.0 non modifié (NDK r28c, API 24), avec les entrées de compilation et les hachages par ABI consignés dans un manifeste de provenance, permettant une reproduction indépendante.
 - Vérification avant chargement: l'hôte contrôle la signature du plugin, la version d'OpenCV, la version du contrat et l'empreinte de l'API Java, et refuse les environnements d'exécution discordants ou altérés.
 - Un seul environnement d'exécution C++ par processus: le plugin ne duplique pas `libc++_shared.so` et partage la dépendance à l'échelle du processus fournie par l'hôte, ce qui évite les plantages causés par la coexistence de plusieurs environnements d'exécution C++.
 - Licences transparentes: chaque APK embarque les textes complets des licences d'OpenCV et de ses composants tiers liés statiquement, récapitulés dans THIRD_PARTY_NOTICES.md.
@@ -68,12 +68,12 @@ Le plugin suit une répartition des rôles privilégiant la compatibilité: l'h�
 3. Écrivez et exécutez vos scripts comme d'habitude: dès qu'un script utilise les API d'image, AutoJs6 charge automatiquement la bibliothèque native OpenCV fournie par le plugin; le code des scripts ne nécessite aucune modification.
 4. Après une mise à jour ou une réinstallation du plugin, quittez complètement puis redémarrez AutoJs6 avant de relancer des scripts d'image, afin que la nouvelle bibliothèque native prenne effet.
 
-> Si le plugin n'apparaît pas dans le centre de plugins, mettez d'abord AutoJs6 à jour vers une version récente (build interne 5237 ou ultérieur). Le plugin lui-même prend en charge les appareils sous Android 7.0 (API 24) et versions ultérieures.
+> Si le plugin n'apparaît pas dans le centre de plugins, mettez d'abord AutoJs6 à jour vers une version récente (build interne 5280 ou ultérieur). Le plugin lui-même prend en charge les appareils sous Android 7.0 (API 24) et versions ultérieures.
 
 <p align="center">
-  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="Le centre de plugins d'AutoJs6 reconnaît OpenCV 1.1.1 et l'affiche comme activé." width="480" />
+  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="Le centre de plugins d'AutoJs6 reconnaît OpenCV 1.1.2 et l'affiche comme activé." width="480" />
 </p>
-<p align="center"><sub>Le centre de plugins d'AutoJs6 reconnaît OpenCV 1.1.1 et l'affiche comme activé.</sub></p>
+<p align="center"><sub>Le centre de plugins d'AutoJs6 reconnaît OpenCV 1.1.2 et l'affiche comme activé.</sub></p>
 
 ******
 
@@ -116,7 +116,7 @@ console.log("OpenCV version: " + Core.getVersionString());
 console.log("Process ABI: " + processAbi);
 ```
 
-En cas de succès, le script affiche `OpenCV version: 4.8.0` et une ABI de processus telle que `arm64-v8a`. Si le chargement échoue, vérifiez dans cet ordre: installez le paquet `universal`, mettez AutoJs6 à jour vers la build interne 5237 ou ultérieure, puis quittez complètement et redémarrez AutoJs6.
+En cas de succès, le script affiche `OpenCV version: 4.8.0` et une ABI de processus telle que `arm64-v8a`. Si le chargement échoue, vérifiez dans cet ordre: installez le paquet `universal`, mettez AutoJs6 à jour vers la build interne 5280 ou ultérieure, puis quittez complètement et redémarrez AutoJs6.
 
 ******
 
@@ -138,7 +138,7 @@ Une fois chargée, une bibliothèque native subsiste aussi longtemps que le proc
 
 #### Que faire si l'hôte est signalé comme trop ancien ou incompatible?
 
-Le plugin exige un build interne d'AutoJs6 égal ou supérieur à 5237; mettez donc d'abord AutoJs6 à jour. Avant le chargement, l'hôte vérifie la version du contrat et l'empreinte de l'API Java, et refuse de charger à la moindre discordance plutôt que de fonctionner avec des risques cachés.
+Le plugin exige un build interne d'AutoJs6 égal ou supérieur à 5280; mettez donc d'abord AutoJs6 à jour. Avant le chargement, l'hôte vérifie la version du contrat et l'empreinte de l'API Java, et refuse de charger à la moindre discordance plutôt que de fonctionner avec des risques cachés.
 
 #### Le plugin est installé mais les fonctions d'image échouent toujours. Quelle peut en être la cause?
 
@@ -182,9 +182,9 @@ plugin id: opencv
 engine: opencv
 variant: 4.8.0
 contract version: 2
-minimum host build: 5237
+minimum host build: 5280
 native library: libopencv_java4.so
-native ndk version: 26.1.10909125
+native ndk version: 28.2.13676358
 java api sha-256: 340976552fda3cce525021f0b072427cabf0aa1c786fb80cfc4a3a8105d90b3f
 ```
 
@@ -208,6 +208,13 @@ Les capacités prévues du plugin et leur état d'avancement sont tenus à jour 
 
 ******
 
+#### v1.1.2
+
+_2026/09/12_
+
+- `Amélioration` Recompilation des 4 binaires `libopencv_java4.so` (un par ABI) avec le NDK r28c (28.2.13676358, Clang 19.0.1), en conservant l'alignement `PT_LOAD` de 16 Ko et une disposition RELRO qui ne partage plus de pages avec des données inscriptibles; le manifeste de provenance, la vérification de compilation et le README ciblent désormais r28c
+- `Amélioration` La version minimale de l'hôte passe au build 5280, premier build acceptant les bibliothèques natives OpenCV compilées avec r26b comme avec r28c
+
 #### v1.1.1
 
 _2026/09/11_
@@ -222,18 +229,6 @@ _2026/08/31_
 - `Correctif` Les bibliothèques natives des 4 ABI ont été reconstruites avec des segments `PT_LOAD` alignés sur 16 Ko et protégées par un contrôle de publication afin qu'OpenCV se charge sur les appareils Android à pages de 16 Ko tout en restant compatible avec ceux à pages de 4 Ko
 - `Amélioration` Les instructions du centre de plugins et le README en 10 langues incluent maintenant une capture réelle de l'état activé et un script d'auto-vérification exécutable affichant la version d'OpenCV et l'ABI du processus
 - `Amélioration` La détection des ABI pris en charge couvre désormais les installations universal, mono-ABI et split, poursuit l'analyse malgré des APK manquants ou corrompus et utilise au besoin la bibliothèque native extraite
-
-#### v1.0.0
-
-_2026/07/22_
-
-- `Fonctionnalité` Première version officielle: fournit l'environnement d'exécution natif OpenCV 4.8.0 derrière les API d'image d'AutoJs6; l'hôte conserve l'API Java d'OpenCV appelée par les scripts, tandis que le plugin embarque `libopencv_java4.so` qui lui correspond exactement
-- `Fonctionnalité` Découverte automatique et négociation de compatibilité avec AutoJs6 via les actions `org.autojs.plugin.INFO` et `org.autojs.plugin.OPENCV` (catégorie `opencv-runtime`), en exposant à l'hôte les métadonnées de version, de contrat et d'empreinte
-- `Fonctionnalité` Cinq variantes d'APK: `arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64`, plus un paquet `universal` tout-en-un, avec signalement dynamique des architectures prises en charge d'après le contenu réel de l'APK
-- `Fonctionnalité` Métadonnées du plugin, instructions, README et changelog disponibles en 10 langues: chinois simplifié, chinois traditionnel (Hong Kong et Taïwan), anglais, français, espagnol, japonais, coréen, russe et arabe
-- `Fonctionnalité` Contrôles de compilation intégrés vérifiant l'inventaire des bibliothèques natives, les architectures ELF, les hachages des charges utiles, l'empreinte de l'API Java, les classes Java OpenCV en double et les ressources de licence; les compilations publiables exigent en outre une identité de signature de confiance
-- `Fonctionnalité` Textes complets des licences d'OpenCV 4.8.0 et de ses composants tiers liés statiquement intégrés à chaque APK; `libc++_shared.so` est fourni et préchargé par un hôte AutoJs6 compatible au lieu d'être dupliqué dans le plugin
-- `Correctif` Reconstruction des bibliothèques natives OpenCV 4.8.0 depuis les sources officielles avec Android NDK 26 (API 24) afin que le plugin et l'hôte partagent la même famille d'environnements d'exécution C++, corrigeant les plantages d'AutoJs6 causés par des exceptions franchissant des frontières d'environnements d'exécution incompatibles
 
 ##### Pour plus d'historique des versions
 
