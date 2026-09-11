@@ -71,9 +71,9 @@ El plugin sigue un reparto de tareas que prioriza la compatibilidad: el host Aut
 > Si el plugin no aparece en el centro de plugins, actualice primero AutoJs6 a una versión reciente (compilación interna 5237 o superior). El propio plugin es compatible con dispositivos con Android 7.0 (API 24) o superior.
 
 <p align="center">
-  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="El centro de complementos de AutoJs6 reconoce OpenCV 1.1.0 y lo muestra habilitado." width="480" />
+  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="El centro de complementos de AutoJs6 reconoce OpenCV 1.1.1 y lo muestra habilitado." width="480" />
 </p>
-<p align="center"><sub>El centro de complementos de AutoJs6 reconoce OpenCV 1.1.0 y lo muestra habilitado.</sub></p>
+<p align="center"><sub>El centro de complementos de AutoJs6 reconoce OpenCV 1.1.1 y lo muestra habilitado.</sub></p>
 
 ******
 
@@ -208,6 +208,12 @@ Las capacidades previstas del plugin y su grado de avance se mantienen como una 
 
 ******
 
+#### v1.1.1
+
+_2026/09/11_
+
+- `Mejora` Verificación de compilación de la alineación de páginas de 16 KB en bibliotecas nativas de 64 bits, con controles del contrato manifest e informes JSON
+
 #### v1.1.0
 
 _2026/08/31_
@@ -306,3 +312,6 @@ El código del proyecto se distribuye bajo la [Mozilla Public License 2.0](https
 - Documentación de AutoJs6: https://docs.autojs6.com
 - Sitio web oficial de OpenCV: https://opencv.org
 - Código fuente de OpenCV 4.8.0: https://github.com/opencv/opencv/tree/4.8.0
+
+
+[16 KB page alignment and build verification](https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/16kb.md)

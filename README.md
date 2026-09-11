@@ -71,9 +71,9 @@ OpenCV 插件 (OpenCV Plugin) 为 AutoJs6 提供图像处理所需的 OpenCV 4.8
 > 若插件中心未显示该插件, 请先将 AutoJs6 升级到较新版本 (内部版本号 5237 及以上). 插件自身支持 Android 7.0 (API 24) 及以上的设备.
 
 <p align="center">
-  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="AutoJs6 插件中心已识别 OpenCV 1.1.0, 且开关处于启用状态." width="480" />
+  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="AutoJs6 插件中心已识别 OpenCV 1.1.1, 且开关处于启用状态." width="480" />
 </p>
-<p align="center"><sub>AutoJs6 插件中心已识别 OpenCV 1.1.0, 且开关处于启用状态.</sub></p>
+<p align="center"><sub>AutoJs6 插件中心已识别 OpenCV 1.1.1, 且开关处于启用状态.</sub></p>
 
 ******
 
@@ -208,6 +208,12 @@ java api sha-256: 340976552fda3cce525021f0b072427cabf0aa1c786fb80cfc4a3a8105d90b
 
 ******
 
+#### v1.1.1
+
+_2026/09/11_
+
+- `优化` 构建阶段校验 64 位原生库的 16 KB 页大小对齐, 检查 manifest 契约并输出 JSON 报告
+
 #### v1.1.0
 
 _2026/08/31_
@@ -306,3 +312,6 @@ app/src/main/res/raw-*/plugin_instruction.md
 - AutoJs6 文档: https://docs.autojs6.com
 - OpenCV 官方网站: https://opencv.org
 - OpenCV 4.8.0 源码: https://github.com/opencv/opencv/tree/4.8.0
+
+
+[16 KB page alignment and build verification](https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/16kb.md)

@@ -10,6 +10,7 @@ import java.util.zip.ZipFile
 import java.util.zip.ZipInputStream
 
 plugins {
+    id("io.github.supermonster003.autojs6-native-alignment")
     id("org.autojs.build.utils")
     id("org.autojs.build.versions")
     id("org.autojs.build.signs")

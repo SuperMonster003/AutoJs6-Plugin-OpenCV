@@ -71,9 +71,9 @@ OpenCV 플러그인 (OpenCV Plugin)은 AutoJs6의 이미지 처리에 필요한 
 > 플러그인 센터에 이 플러그인이 보이지 않으면 먼저 AutoJs6를 최신 버전 (내부 버전 코드 5237 이상)으로 업데이트하십시오. 플러그인 자체는 Android 7.0 (API 24) 이상 기기를 지원합니다.
 
 <p align="center">
-  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="AutoJs6 플러그인 센터가 OpenCV 1.1.0을 인식하고 활성화된 상태로 표시합니다." width="480" />
+  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="AutoJs6 플러그인 센터가 OpenCV 1.1.1을 인식하고 활성화된 상태로 표시합니다." width="480" />
 </p>
-<p align="center"><sub>AutoJs6 플러그인 센터가 OpenCV 1.1.0을 인식하고 활성화된 상태로 표시합니다.</sub></p>
+<p align="center"><sub>AutoJs6 플러그인 센터가 OpenCV 1.1.1을 인식하고 활성화된 상태로 표시합니다.</sub></p>
 
 ******
 
@@ -208,6 +208,12 @@ java api sha-256: 340976552fda3cce525021f0b072427cabf0aa1c786fb80cfc4a3a8105d90b
 
 ******
 
+#### v1.1.1
+
+_2026/09/11_
+
+- `개선` 64비트 네이티브 라이브러리의 16 KB 페이지 정렬을 빌드 시 검증, manifest 계약 검사 및 JSON 보고서 지원
+
 #### v1.1.0
 
 _2026/08/31_
@@ -306,3 +312,6 @@ app/src/main/res/raw-*/plugin_instruction.md
 - AutoJs6 문서: https://docs.autojs6.com
 - OpenCV 공식 웹사이트: https://opencv.org
 - OpenCV 4.8.0 소스 코드: https://github.com/opencv/opencv/tree/4.8.0
+
+
+[16 KB page alignment and build verification](https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/16kb.md)

@@ -71,9 +71,9 @@
 > Если плагин не появился в центре плагинов, сначала обновите AutoJs6 до свежей версии (внутренняя сборка 5237 или новее). Сам плагин поддерживает устройства с Android 7.0 (API 24) и выше.
 
 <p align="center">
-  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="Центр плагинов AutoJs6 распознаёт OpenCV 1.1.0 и показывает, что он включён." width="480" />
+  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="Центр плагинов AutoJs6 распознаёт OpenCV 1.1.1 и показывает, что он включён." width="480" />
 </p>
-<p align="center"><sub>Центр плагинов AutoJs6 распознаёт OpenCV 1.1.0 и показывает, что он включён.</sub></p>
+<p align="center"><sub>Центр плагинов AutoJs6 распознаёт OpenCV 1.1.1 и показывает, что он включён.</sub></p>
 
 ******
 
@@ -208,6 +208,12 @@ java api sha-256: 340976552fda3cce525021f0b072427cabf0aa1c786fb80cfc4a3a8105d90b
 
 ******
 
+#### v1.1.1
+
+_2026/09/11_
+
+- `Улучшение` Проверка выравнивания страниц 16 KB для 64-битных нативных библиотек при сборке, включая контракт manifest и отчеты JSON
+
 #### v1.1.0
 
 _2026/08/31_
@@ -306,3 +312,6 @@ app/src/main/res/raw-*/plugin_instruction.md
 - Документация AutoJs6: https://docs.autojs6.com
 - Официальный сайт OpenCV: https://opencv.org
 - Исходный код OpenCV 4.8.0: https://github.com/opencv/opencv/tree/4.8.0
+
+
+[16 KB page alignment and build verification](https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/16kb.md)

@@ -71,9 +71,9 @@ The plugin follows a compatibility-first division of work: the AutoJs6 host reta
 > If the plugin does not show up in the plugin center, upgrade AutoJs6 to a recent version first (internal build 5237 or above). The plugin itself supports devices running Android 7.0 (API 24) and above.
 
 <p align="center">
-  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="AutoJs6 Plugin Center recognizes OpenCV 1.1.0 and shows it enabled." width="480" />
+  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="AutoJs6 Plugin Center recognizes OpenCV 1.1.1 and shows it enabled." width="480" />
 </p>
-<p align="center"><sub>AutoJs6 Plugin Center recognizes OpenCV 1.1.0 and shows it enabled.</sub></p>
+<p align="center"><sub>AutoJs6 Plugin Center recognizes OpenCV 1.1.1 and shows it enabled.</sub></p>
 
 ******
 
@@ -208,6 +208,12 @@ The plugin's planned capabilities and their completion status are maintained as 
 
 ******
 
+#### v1.1.1
+
+_2026/09/11_
+
+- `Improvement` Build verification of 16 KB page alignment for 64-bit native libraries, including manifest contract checks and JSON reports
+
 #### v1.1.0
 
 _2026/08/31_
@@ -306,3 +312,6 @@ Project code is licensed under the [Mozilla Public License 2.0](https://github.c
 - AutoJs6 documentation: https://docs.autojs6.com
 - OpenCV official website: https://opencv.org
 - OpenCV 4.8.0 source: https://github.com/opencv/opencv/tree/4.8.0
+
+
+[16 KB page alignment and build verification](https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/16kb.md)

@@ -239,3 +239,6 @@ app/src/main/res/raw-*/plugin_instruction.md
 - {{ text_link_autojs6_docs }}: {{ autojs6_docs_url }}
 - {{ text_link_opencv_official }}: {{ opencv_official_url }}
 - {{ text_link_opencv_source }}: {{ opencv_source_url }}
+
+
+[16 KB page alignment and build verification](https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/16kb.md)

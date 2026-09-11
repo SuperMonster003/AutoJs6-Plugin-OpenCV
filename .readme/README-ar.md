@@ -71,9 +71,9 @@
 > إذا لم تظهر الإضافة في مركز الإضافات, فحدث AutoJs6 أولا إلى إصدار حديث (البنية الداخلية 5237 أو أعلى). وتدعم الإضافة نفسها الأجهزة العاملة بنظام Android 7.0 (API 24) وما فوق.
 
 <p align="center">
-  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="يتعرّف مركز إضافات AutoJs6 على OpenCV 1.1.0 ويعرضه في حالة التمكين." width="480" />
+  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="يتعرّف مركز إضافات AutoJs6 على OpenCV 1.1.1 ويعرضه في حالة التمكين." width="480" />
 </p>
-<p align="center"><sub>يتعرّف مركز إضافات AutoJs6 على OpenCV 1.1.0 ويعرضه في حالة التمكين.</sub></p>
+<p align="center"><sub>يتعرّف مركز إضافات AutoJs6 على OpenCV 1.1.1 ويعرضه في حالة التمكين.</sub></p>
 
 ******
 
@@ -208,6 +208,12 @@ java api sha-256: 340976552fda3cce525021f0b072427cabf0aa1c786fb80cfc4a3a8105d90b
 
 ******
 
+#### v1.1.1
+
+_2026/09/11_
+
+- `تحسين` التحقق أثناء البناء من محاذاة صفحات 16 KB للمكتبات الأصلية ذات 64 بت, مع فحص عقد manifest وتقارير JSON
+
 #### v1.1.0
 
 _2026/08/31_
@@ -306,3 +312,6 @@ app/src/main/res/raw-*/plugin_instruction.md
 - وثائق AutoJs6: https://docs.autojs6.com
 - الموقع الرسمي لـ OpenCV: https://opencv.org
 - الشفرة المصدرية لـ OpenCV 4.8.0: https://github.com/opencv/opencv/tree/4.8.0
+
+
+[16 KB page alignment and build verification](https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/16kb.md)
