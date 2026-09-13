@@ -212,6 +212,7 @@ java api sha-256: 340976552fda3cce525021f0b072427cabf0aa1c786fb80cfc4a3a8105d90b
 
 _2026/09/13_
 
+- `修復` 版本日期保持統一的英文格式
 - `優化` 以 NDK r28c (28.2.13676358, Clang 19.0.1) 重新構建 4 個 ABI 的 `libopencv_java4.so`, 保持 16 KB `PT_LOAD` 對齊, 且 RELRO 段末尾之後不再與可寫資料共用記憶體頁; provenance 清單, 構建門禁與 README 同步更新為 r28c
 - `優化` 最低宿主版本提升至 build 5280, 該版本起宿主同時接受 r26b 與 r28c 構建的 OpenCV 原生庫
 - `優化` 發佈下載檔案產生前校驗 APK 版本, 簽署與完整變體集合
