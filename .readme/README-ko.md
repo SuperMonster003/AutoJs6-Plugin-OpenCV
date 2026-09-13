@@ -71,9 +71,9 @@ OpenCV 플러그인 (OpenCV Plugin)은 AutoJs6의 이미지 처리에 필요한 
 > 플러그인 센터에 이 플러그인이 보이지 않으면 먼저 AutoJs6를 최신 버전 (내부 버전 코드 5280 이상)으로 업데이트하십시오. 플러그인 자체는 Android 7.0 (API 24) 이상 기기를 지원합니다.
 
 <p align="center">
-  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="AutoJs6 플러그인 센터가 OpenCV 1.1.2을 인식하고 활성화된 상태로 표시합니다." width="480" />
+  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="AutoJs6 플러그인 센터가 OpenCV 1.1.3을 인식하고 활성화된 상태로 표시합니다." width="480" />
 </p>
-<p align="center"><sub>AutoJs6 플러그인 센터가 OpenCV 1.1.2을 인식하고 활성화된 상태로 표시합니다.</sub></p>
+<p align="center"><sub>AutoJs6 플러그인 센터가 OpenCV 1.1.3을 인식하고 활성화된 상태로 표시합니다.</sub></p>
 
 ******
 
@@ -208,30 +208,26 @@ java api sha-256: 340976552fda3cce525021f0b072427cabf0aa1c786fb80cfc4a3a8105d90b
 
 ******
 
-#### v1.1.2
+#### v1.1.3
 
 _2026/09/13_
 
 - `수정` 버전 날짜를 일관된 영어 형식으로 표시
 - `수정` 런타임 최소 호스트 버전을 r28c 매니페스트 요구 사항 (5280) 과 일치시킴
+- `개선` 다운로드 파일 생성 전에 릴리스 APK의 버전, 서명 및 전체 변형 구성을 검증
+
+#### v1.1.2
+
+_2026/09/13_
+
 - `개선` 4개 ABI의 `libopencv_java4.so`를 NDK r28c (28.2.13676358, Clang 19.0.1)로 다시 빌드하여 16 KB `PT_LOAD` 정렬을 유지하고 RELRO 끝 이후가 쓰기 가능한 데이터와 페이지를 공유하지 않도록 변경; provenance 매니페스트, 빌드 게이트, README를 r28c로 갱신
 - `개선` 최소 호스트 버전을 build 5280으로 상향 (r26b와 r28c로 빌드된 OpenCV 네이티브 라이브러리를 모두 허용하는 첫 호스트 빌드)
-- `개선` 다운로드 파일 생성 전에 릴리스 APK의 버전, 서명 및 전체 변형 구성을 검증
 
 #### v1.1.1
 
 _2026/09/11_
 
 - `개선` 64비트 네이티브 라이브러리의 16 KB 페이지 정렬을 빌드 시 검증, manifest 계약 검사 및 JSON 보고서 지원
-
-#### v1.1.0
-
-_2026/08/31_
-
-- `기능` 릴리스 다운로드에 5개 아키텍처 APK, `SHA256SUMS.txt`, 네이티브 빌드 provenance 매니페스트를 함께 제공하여 기기에 맞는 패키지를 선택하고 파일을 독립적으로 검증할 수 있게 했습니다
-- `수정` 4개 ABI 네이티브 라이브러리를 16 KB `PT_LOAD` 정렬로 다시 빌드하고 릴리스 검증을 추가하여 4 KB 기기 호환성을 유지하면서 16 KB page-size Android 기기에서 OpenCV를 로드할 수 있게 했습니다
-- `개선` 플러그인 센터 안내와 10개 언어 README에 실제 활성화 상태 스크린샷과 OpenCV 버전 및 프로세스 ABI를 출력하는 실행 가능한 자체 점검 스크립트를 추가했습니다
-- `개선` 지원 ABI 감지를 universal, 단일 ABI, split 설치까지 확장하고 APK 경로가 없거나 손상되어도 스캔을 계속하거나 추출된 네이티브 라이브러리로 대체할 수 있게 했습니다
 
 ##### 더 많은 릴리스 기록
 
