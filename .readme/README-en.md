@@ -71,9 +71,9 @@ The plugin follows a compatibility-first division of work: the AutoJs6 host reta
 > If the plugin does not show up in the plugin center, upgrade AutoJs6 to a recent version first (internal build 5280 or above). The plugin itself supports devices running Android 7.0 (API 24) and above.
 
 <p align="center">
-  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="AutoJs6 Plugin Center recognizes OpenCV 1.1.2 and shows it enabled." width="480" />
+  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="AutoJs6 Plugin Center recognizes OpenCV 1.1.3 and shows it enabled." width="480" />
 </p>
-<p align="center"><sub>AutoJs6 Plugin Center recognizes OpenCV 1.1.2 and shows it enabled.</sub></p>
+<p align="center"><sub>AutoJs6 Plugin Center recognizes OpenCV 1.1.3 and shows it enabled.</sub></p>
 
 ******
 
@@ -208,30 +208,26 @@ The plugin's planned capabilities and their completion status are maintained as 
 
 ******
 
-#### v1.1.2
+#### v1.1.3
 
 _2026/09/13_
 
 - `Fix` Version dates use a consistent English format
 - `Fix` Align the runtime minimum host version with the r28c manifest requirement (5280)
+- `Improvement` Validate release APK versions, signing and the complete variant set before creating download artifacts
+
+#### v1.1.2
+
+_2026/09/13_
+
 - `Improvement` Rebuilt the 4 ABI `libopencv_java4.so` binaries with NDK r28c (28.2.13676358, Clang 19.0.1), keeping 16 KB `PT_LOAD` alignment and a RELRO layout that no longer shares pages with writable data; the provenance manifest, build gate, and README now pin r28c
 - `Improvement` Raised the minimum host version to build 5280, the first host build that accepts both r26b and r28c OpenCV native builds
-- `Improvement` Validate release APK versions, signing and the complete variant set before creating download artifacts
 
 #### v1.1.1
 
 _2026/09/11_
 
 - `Improvement` Build verification of 16 KB page alignment for 64-bit native libraries, including manifest contract checks and JSON reports
-
-#### v1.1.0
-
-_2026/08/31_
-
-- `Feature` Release downloads now bundle the 5 architecture APKs, `SHA256SUMS.txt`, and the native-build provenance manifest so users can select the right package and verify files independently
-- `Fix` Rebuilt all 4 ABI native libraries with 16 KB `PT_LOAD` alignment and added release gates so OpenCV loads on 16 KB page-size Android devices while remaining compatible with 4 KB devices
-- `Improvement` Expanded the plugin-center instructions and 10-language README with a real enabled-state screenshot and a runnable self-check that prints the OpenCV version and process ABI
-- `Improvement` Made supported-ABI reporting resilient across universal, single-ABI, and split installs, including missing or corrupt APK paths and extracted-library fallback
 
 ##### For more release history
 

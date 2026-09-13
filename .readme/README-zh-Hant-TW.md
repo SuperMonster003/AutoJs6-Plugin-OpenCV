@@ -71,9 +71,9 @@ OpenCV 外掛 (OpenCV Plugin) 為 AutoJs6 提供影像處理所需的 OpenCV 4.8
 > 若外掛中心未顯示該外掛, 請先將 AutoJs6 升級到較新版本 (內部版本號 5280 及以上). 外掛自身支援 Android 7.0 (API 24) 及以上的裝置.
 
 <p align="center">
-  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="AutoJs6 外掛中心已識別 OpenCV 1.1.2, 且開關處於啟用狀態." width="480" />
+  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="AutoJs6 外掛中心已識別 OpenCV 1.1.3, 且開關處於啟用狀態." width="480" />
 </p>
-<p align="center"><sub>AutoJs6 外掛中心已識別 OpenCV 1.1.2, 且開關處於啟用狀態.</sub></p>
+<p align="center"><sub>AutoJs6 外掛中心已識別 OpenCV 1.1.3, 且開關處於啟用狀態.</sub></p>
 
 ******
 
@@ -208,30 +208,26 @@ java api sha-256: 340976552fda3cce525021f0b072427cabf0aa1c786fb80cfc4a3a8105d90b
 
 ******
 
-#### v1.1.2
+#### v1.1.3
 
 _2026/09/13_
 
 - `修正` 版本日期保持統一的英文格式
 - `修正` 執行時最低宿主版本與 r28c Manifest 要求 (5280) 保持一致
+- `改善` 發行下載檔案產生前驗證 APK 版本, 簽章與完整變體集合
+
+#### v1.1.2
+
+_2026/09/13_
+
 - `改善` 以 NDK r28c (28.2.13676358, Clang 19.0.1) 重新建置 4 個 ABI 的 `libopencv_java4.so`, 保持 16 KB `PT_LOAD` 對齊, 且 RELRO 區段末尾之後不再與可寫資料共用記憶體頁; provenance 清單, 建置門禁與 README 同步更新為 r28c
 - `改善` 最低宿主版本提升至 build 5280, 該版本起宿主同時接受 r26b 與 r28c 建置的 OpenCV 原生程式庫
-- `改善` 發行下載檔案產生前驗證 APK 版本, 簽章與完整變體集合
 
 #### v1.1.1
 
 _2026/09/11_
 
 - `改善` 建置階段校驗 64 位原生函式庫的 16 KB 頁面大小對齊, 檢查 manifest 契約並輸出 JSON 報告
-
-#### v1.1.0
-
-_2026/08/31_
-
-- `新增` 發行下載現統一包含 5 個架構安裝套件, `SHA256SUMS.txt` 與原生建置 provenance 清單, 方便依裝置選擇套件並獨立驗證檔案
-- `修正` 以 16 KB `PT_LOAD` 對齊重新建置 4 個 ABI 的原生程式庫並加入發行門檻, 使 OpenCV 可在 16 KB page-size Android 裝置上載入, 同時維持對 4 KB 裝置的相容性
-- `改善` 擴充外掛中心說明與 10 種語言 README: 加入實際啟用狀態截圖和可直接執行的自我檢查腳本, 輸出 OpenCV 版本與目前行程 ABI
-- `改善` 強化支援 ABI 的辨識邏輯: 涵蓋 universal, 單一架構與 split 安裝, 並能在 APK 路徑遺失或損壞時繼續掃描或使用已擷取原生程式庫備援
 
 ##### 更多發行記錄可參閱
 

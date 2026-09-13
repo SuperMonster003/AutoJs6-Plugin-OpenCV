@@ -121,7 +121,7 @@ class OpenCvPluginInfoServiceTest {
             capabilities.getString(OpenCvPluginContract.META_DATA_NATIVE_LIBRARY),
         )
         assertEquals(
-            OpenCvPluginContract.EXPECTED_NATIVE_NDK_VERSION,
+            BuildConfig.OPENCV_NATIVE_NDK_VERSION,
             capabilities.getString(OpenCvPluginContract.META_DATA_NATIVE_NDK_VERSION),
         )
         assertEquals(

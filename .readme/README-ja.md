@@ -71,9 +71,9 @@ OpenCV プラグイン (OpenCV Plugin) は, AutoJs6 の画像処理に必要な 
 > プラグインセンターにこのプラグインが表示されない場合は, まず AutoJs6 を新しいバージョン (内部バージョンコード 5280 以上) に更新してください. プラグイン自体は Android 7.0 (API 24) 以上の端末に対応しています.
 
 <p align="center">
-  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="AutoJs6 のプラグインセンターが OpenCV 1.1.2 を認識し, 有効状態で表示しています." width="480" />
+  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="AutoJs6 のプラグインセンターが OpenCV 1.1.3 を認識し, 有効状態で表示しています." width="480" />
 </p>
-<p align="center"><sub>AutoJs6 のプラグインセンターが OpenCV 1.1.2 を認識し, 有効状態で表示しています.</sub></p>
+<p align="center"><sub>AutoJs6 のプラグインセンターが OpenCV 1.1.3 を認識し, 有効状態で表示しています.</sub></p>
 
 ******
 
@@ -208,30 +208,26 @@ java api sha-256: 340976552fda3cce525021f0b072427cabf0aa1c786fb80cfc4a3a8105d90b
 
 ******
 
-#### v1.1.2
+#### v1.1.3
 
 _2026/09/13_
 
 - `修正` バージョン日付は英語の統一形式で表示されます
 - `修正` 実行時の最小ホストバージョンを r28c マニフェストの要件 (5280) に統一
+- `改善` ダウンロード用ファイルの作成前に, リリース APK のバージョン, 署名, バリアントの完全性を検証
+
+#### v1.1.2
+
+_2026/09/13_
+
 - `改善` 4 つの ABI の `libopencv_java4.so` を NDK r28c (28.2.13676358, Clang 19.0.1) で再ビルドし, 16 KB の `PT_LOAD` アラインメントを維持しつつ RELRO 末尾以降が書き込み可能データとページを共有しないレイアウトに変更; provenance マニフェスト, ビルドゲート, README も r28c に更新
 - `改善` 最低ホストバージョンを build 5280 に引き上げ (r26b と r28c の両方でビルドされた OpenCV ネイティブライブラリを受け入れる最初のホストビルド)
-- `改善` ダウンロード用ファイルの作成前に, リリース APK のバージョン, 署名, バリアントの完全性を検証
 
 #### v1.1.1
 
 _2026/09/11_
 
 - `改善` 64 ビットのネイティブライブラリの 16 KB ページアラインメントをビルド時に検証, manifest 契約の検査と JSON レポートに対応
-
-#### v1.1.0
-
-_2026/08/31_
-
-- `機能` リリースのダウンロードに 5 種類のアーキテクチャ APK, `SHA256SUMS.txt`, ネイティブビルド provenance マニフェストをまとめ, 端末に合うパッケージの選択とファイルの独立検証を行えるようにしました
-- `修正` 4 ABI のネイティブライブラリを 16 KB `PT_LOAD` アラインメントで再ビルドしリリースゲートを追加して, 4 KB 端末との互換性を保ちながら 16 KB page-size Android 端末で OpenCV をロードできるようにしました
-- `改善` プラグインセンターの説明と 10 言語の README に実際の有効状態のスクリーンショットと, OpenCV バージョンおよびプロセス ABI を出力する実行可能なセルフチェックを追加しました
-- `改善` 対応 ABI の検出を universal, 単一 ABI, split インストールに拡張し, APK パスの欠落や破損があっても走査を続けて展開済みネイティブライブラリへフォールバックできるようにしました
 
 ##### その他のリリース履歴
 
