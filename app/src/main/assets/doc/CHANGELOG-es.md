@@ -9,6 +9,7 @@
 ###### 2026/09/13
 
 * `Corrección` Las fechas de versión mantienen un formato uniforme en inglés
+* `Corrección` Alinear la versión mínima del host en ejecución con el requisito del manifiesto r28c (5280)
 * `Mejora` Se reconstruyeron los 4 binarios `libopencv_java4.so` (uno por ABI) con NDK r28c (28.2.13676358, Clang 19.0.1), manteniendo la alineación `PT_LOAD` de 16 KB y un diseño RELRO que ya no comparte páginas con datos escribibles; el manifiesto de provenance, la verificación de compilación y el README fijan ahora r28c
 * `Mejora` La versión mínima del host sube al build 5280, el primero que acepta bibliotecas nativas de OpenCV compiladas tanto con r26b como con r28c
 * `Mejora` Validación de las versiones, firmas y variantes completas de los APK antes de crear los archivos de descarga

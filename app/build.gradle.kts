@@ -694,6 +694,7 @@ android {
         versionName = versions.appVersionName
 
         buildConfigField("String", "VERSION_DATE", "\"${utils.getDateString("MMM d, yyyy", "GMT+08:00")}\"")
+        buildConfigField("long", "REQUIRED_HOST_VERSION_CODE", "${requiredHostVersionCode}L")
         buildConfigField("String", "OPENCV_VERSION", "\"$openCvVersion\"")
         buildConfigField("String", "OPENCV_NATIVE_LIBRARY", "\"$openCvNativeLibrary\"")
         buildConfigField("String", "OPENCV_NATIVE_NDK_VERSION", "\"$openCvNativeNdkVersion\"")

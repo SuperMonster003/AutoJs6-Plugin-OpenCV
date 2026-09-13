@@ -13,7 +13,8 @@
         "Validación de las versiones, firmas y variantes completas de los APK antes de crear los archivos de descarga"
       ],
       "fix": [
-        "Las fechas de versión mantienen un formato uniforme en inglés"
+        "Las fechas de versión mantienen un formato uniforme en inglés",
+        "Alinear la versión mínima del host en ejecución con el requisito del manifiesto r28c (5280)"
       ]
     },
     "v1.1.1": {

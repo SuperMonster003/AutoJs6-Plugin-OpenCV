@@ -3,6 +3,7 @@ package io.github.supermonster003.autojs6.plugin.opencv
 import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
+import android.content.pm.PackageManager
 import android.content.ServiceConnection
 import android.os.Build
 import android.os.IBinder
@@ -96,7 +97,15 @@ class OpenCvPluginInfoServiceTest {
 
         val capabilities = requireNotNull(info.capabilities) { "Plugin capabilities are missing" }
         assertEquals(
-            OpenCvPluginContract.REQUIRED_HOST_VERSION_CODE,
+            BuildConfig.REQUIRED_HOST_VERSION_CODE,
+            capabilities.getLong(PluginCapabilityKeys.REQUIRES_HOST_VERSION),
+        )
+        val manifest = context.packageManager.getServiceInfo(
+            ComponentName(context, OpenCvPluginInfoService::class.java),
+            PackageManager.GET_META_DATA,
+        ).metaData
+        assertEquals(
+            manifest.getInt(PluginCapabilityKeys.REQUIRES_HOST_VERSION).toLong(),
             capabilities.getLong(PluginCapabilityKeys.REQUIRES_HOST_VERSION),
         )
         assertEquals(

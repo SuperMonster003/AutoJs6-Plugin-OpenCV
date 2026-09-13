@@ -13,7 +13,8 @@
         "Validate release APK versions, signing and the complete variant set before creating download artifacts"
       ],
       "fix": [
-        "Version dates use a consistent English format"
+        "Version dates use a consistent English format",
+        "Align the runtime minimum host version with the r28c manifest requirement (5280)"
       ]
     },
     "v1.1.1": {
