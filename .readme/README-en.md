@@ -210,10 +210,11 @@ The plugin's planned capabilities and their completion status are maintained as 
 
 #### v1.1.2
 
-_2026/09/12_
+_2026/09/13_
 
 - `Improvement` Rebuilt the 4 ABI `libopencv_java4.so` binaries with NDK r28c (28.2.13676358, Clang 19.0.1), keeping 16 KB `PT_LOAD` alignment and a RELRO layout that no longer shares pages with writable data; the provenance manifest, build gate, and README now pin r28c
 - `Improvement` Raised the minimum host version to build 5280, the first host build that accepts both r26b and r28c OpenCV native builds
+- `Improvement` Validate release APK versions, signing and the complete variant set before creating download artifacts
 
 #### v1.1.1
 
