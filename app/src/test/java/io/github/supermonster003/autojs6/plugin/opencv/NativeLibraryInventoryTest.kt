@@ -151,7 +151,8 @@ class NativeLibraryInventoryTest {
         assertEquals(2, OpenCvPluginContract.VERSION)
         assertEquals(5237L, OpenCvPluginContract.REQUIRED_HOST_VERSION_CODE)
         assertEquals("opencv_java4", OpenCvPluginContract.NATIVE_LIBRARY_NAME)
-        assertEquals("26.1.10909125", OpenCvPluginContract.EXPECTED_NATIVE_NDK_VERSION)
+        assertEquals("28.2.13676358", OpenCvPluginContract.EXPECTED_NATIVE_NDK_VERSION)
+        assertEquals(5280L, BuildConfig.REQUIRED_HOST_VERSION_CODE)
         assertEquals(
             OpenCvPluginContract.EXPECTED_NATIVE_NDK_VERSION,
             BuildConfig.OPENCV_NATIVE_NDK_VERSION,

@@ -9,6 +9,7 @@
 ###### 2026/09/13
 
 * `Fix` Version dates use a consistent English format
+* `Fix` Align the runtime minimum host version with the r28c manifest requirement (5280)
 * `Improvement` Rebuilt the 4 ABI `libopencv_java4.so` binaries with NDK r28c (28.2.13676358, Clang 19.0.1), keeping 16 KB `PT_LOAD` alignment and a RELRO layout that no longer shares pages with writable data; the provenance manifest, build gate, and README now pin r28c
 * `Improvement` Raised the minimum host version to build 5280, the first host build that accepts both r26b and r28c OpenCV native builds
 * `Improvement` Validate release APK versions, signing and the complete variant set before creating download artifacts

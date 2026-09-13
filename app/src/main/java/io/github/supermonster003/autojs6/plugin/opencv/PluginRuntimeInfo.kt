@@ -25,7 +25,7 @@ internal fun Context.openCvPluginInfo(): PluginInfo {
         variant = OpenCvPluginContract.VARIANT_4_8_0
         supportedAbis = NativeLibraryInventory.supportedAbis(this@openCvPluginInfo)
         capabilities = Bundle().apply {
-            putLong(PluginCapabilityKeys.REQUIRES_HOST_VERSION, OpenCvPluginContract.REQUIRED_HOST_VERSION_CODE)
+            putLong(PluginCapabilityKeys.REQUIRES_HOST_VERSION, BuildConfig.REQUIRED_HOST_VERSION_CODE)
             putInt(OpenCvPluginContract.META_DATA_CONTRACT_VERSION, OpenCvPluginContract.VERSION)
             putString(OpenCvPluginContract.META_DATA_OPENCV_VERSION, OpenCvPluginContract.VARIANT_4_8_0)
             putString(OpenCvPluginContract.META_DATA_NATIVE_LIBRARY, OpenCvPluginContract.NATIVE_LIBRARY_NAME)
