@@ -71,9 +71,9 @@ Le plugin suit une répartition des rôles privilégiant la compatibilité: l'h�
 > Si le plugin n'apparaît pas dans le centre de plugins, mettez d'abord AutoJs6 à jour vers une version récente (build interne 5280 ou ultérieur). Le plugin lui-même prend en charge les appareils sous Android 7.0 (API 24) et versions ultérieures.
 
 <p align="center">
-  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="Le centre de plugins d'AutoJs6 reconnaît OpenCV 1.1.3 et l'affiche comme activé." width="480" />
+  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="Le centre de plugins d'AutoJs6 reconnaît OpenCV 1.1.4 et l'affiche comme activé." width="480" />
 </p>
-<p align="center"><sub>Le centre de plugins d'AutoJs6 reconnaît OpenCV 1.1.3 et l'affiche comme activé.</sub></p>
+<p align="center"><sub>Le centre de plugins d'AutoJs6 reconnaît OpenCV 1.1.4 et l'affiche comme activé.</sub></p>
 
 ******
 
@@ -208,6 +208,12 @@ Les capacités prévues du plugin et leur état d'avancement sont tenus à jour 
 
 ******
 
+#### v1.1.4
+
+_2026/09/15_
+
+- `Amélioration` compileSdk et targetSdk passent à 37 (Android 17) ; le comportement du plugin ne dépend pas de la nouvelle cible
+
 #### v1.1.3
 
 _2026/09/13_
@@ -222,12 +228,6 @@ _2026/09/13_
 
 - `Amélioration` Recompilation des 4 binaires `libopencv_java4.so` (un par ABI) avec le NDK r28c (28.2.13676358, Clang 19.0.1), en conservant l'alignement `PT_LOAD` de 16 Ko et une disposition RELRO qui ne partage plus de pages avec des données inscriptibles; le manifeste de provenance, la vérification de compilation et le README ciblent désormais r28c
 - `Amélioration` La version minimale de l'hôte passe au build 5280, premier build acceptant les bibliothèques natives OpenCV compilées avec r26b comme avec r28c
-
-#### v1.1.1
-
-_2026/09/11_
-
-- `Amélioration` Vérification à la compilation de l'alignement des pages de 16 KB des bibliothèques natives 64 bits, avec contrôle du contrat manifest et rapports JSON
 
 ##### Pour plus d'historique des versions
 
