@@ -71,9 +71,9 @@ OpenCV 插件 (OpenCV Plugin) 為 AutoJs6 提供圖像處理所需的 OpenCV 4.8
 > 若插件中心未顯示該插件, 請先將 AutoJs6 升級到較新版本 (內部版本號 5280 及以上). 插件自身支援 Android 7.0 (API 24) 及以上的裝置.
 
 <p align="center">
-  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="AutoJs6 插件中心已識別 OpenCV 1.1.3, 且開關處於啓用狀態." width="480" />
+  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="AutoJs6 插件中心已識別 OpenCV 1.1.4, 且開關處於啓用狀態." width="480" />
 </p>
-<p align="center"><sub>AutoJs6 插件中心已識別 OpenCV 1.1.3, 且開關處於啓用狀態.</sub></p>
+<p align="center"><sub>AutoJs6 插件中心已識別 OpenCV 1.1.4, 且開關處於啓用狀態.</sub></p>
 
 ******
 
@@ -208,6 +208,12 @@ java api sha-256: 340976552fda3cce525021f0b072427cabf0aa1c786fb80cfc4a3a8105d90b
 
 ******
 
+#### v1.1.4
+
+_2026/09/15_
+
+- `優化` 將 compileSdk 與 targetSdk 提升到 37 (Android 17), 插件行為不受新目標版本影響
+
 #### v1.1.3
 
 _2026/09/13_
@@ -222,12 +228,6 @@ _2026/09/13_
 
 - `優化` 以 NDK r28c (28.2.13676358, Clang 19.0.1) 重新構建 4 個 ABI 的 `libopencv_java4.so`, 保持 16 KB `PT_LOAD` 對齊, 且 RELRO 段末尾之後不再與可寫資料共用記憶體頁; provenance 清單, 構建門禁與 README 同步更新為 r28c
 - `優化` 最低宿主版本提升至 build 5280, 該版本起宿主同時接受 r26b 與 r28c 構建的 OpenCV 原生庫
-
-#### v1.1.1
-
-_2026/09/11_
-
-- `優化` 建置階段校驗 64 位原生程式庫的 16 KB 頁面大小對齊, 檢查 manifest 契約並輸出 JSON 報告
 
 ##### 更多發行歷史可參閱
 
