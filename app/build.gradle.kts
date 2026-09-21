@@ -365,7 +365,7 @@ fun verifyOpenCvNativeProvenance(
         !openCvNativeNdkReleasePattern.matches(build["androidNdkRelease"] as String) ||
         (build["androidMinSdk"] as? Number)?.toInt() != expectedApiLevel ||
         build["cmakeVersion"] != "3.22.1" ||
-        (build["compilerIdent"] as? String)?.contains("clang version 17.0.2") != true ||
+        (build["compilerIdent"] as? String)?.contains("clang version 19.0.1") != true ||
         build["stl"] != "c++_shared" ||
         build["libcxxSharedPackaged"] != false ||
         (build["elfLoadSegmentAlignmentBytes"] as? Number)?.toInt() != openCvElfMinLoadAlignment
