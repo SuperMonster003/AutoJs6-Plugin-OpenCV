@@ -44,3 +44,9 @@ python -m unittest discover -s .python -p test_release_archive.py
 ```
 
 `Unflavored` is the representative Debug build; release validation always checks all configured flavors. Run instrumentation on a compatible host/device for discovery, binding, getInfo, actual native/Binder happy paths, invalid input, rebind and cleanup. Verify every published ABI. Exercise arm64 and x86_64 when those ABIs are shipped, and a 16 KB device where supported. ColorOS activation and device tests require explicit evidence; compiling tests or checking ELF alignment does not establish a device pass. Record any missing device/flavor coverage in the release assessment.
+
+
+## Icon Studio publication snapshot (2026-10-04)
+
+- `.icons/recipe.json` and its content-addressed original assets own the current icon geometry, tone and backgrounds. Keep the portable renderer, generated resources, keep rules and icon CI in the same change.
+- Use `.python/generate_icon_studio.py --check` for read-only reproduction checks. Optical size bands are advisory; retain canvas, transparency and safe-circle checks. Three uses neutral foregrounds and fixed #FAFAFA / #212121 surfaces; other plugins may use colored artwork and custom or transparent surfaces.

@@ -71,9 +71,9 @@ OpenCV 插件 (OpenCV Plugin) 為 AutoJs6 提供圖像處理所需的 OpenCV 4.8
 > 若插件中心未顯示該插件, 請先將 AutoJs6 升級到較新版本 (內部版本號 5280 及以上). 插件自身支援 Android 7.0 (API 24) 及以上的裝置.
 
 <p align="center">
-  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="AutoJs6 插件中心已識別 OpenCV 1.1.4, 且開關處於啓用狀態." width="480" />
+  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="AutoJs6 插件中心已識別 OpenCV 1.1.5, 且開關處於啓用狀態." width="480" />
 </p>
-<p align="center"><sub>AutoJs6 插件中心已識別 OpenCV 1.1.4, 且開關處於啓用狀態.</sub></p>
+<p align="center"><sub>AutoJs6 插件中心已識別 OpenCV 1.1.5, 且開關處於啓用狀態.</sub></p>
 
 ******
 
@@ -208,6 +208,12 @@ java api sha-256: 340976552fda3cce525021f0b072427cabf0aa1c786fb80cfc4a3a8105d90b
 
 ******
 
+#### v1.1.5
+
+_2026/10/04_
+
+- `優化` 外掛程式中心圖示採用統一工作台調整後的尺寸, 位置, 明暗圖稿與圓形底色, 保留可重建原稿和參數
+
 #### v1.1.4
 
 _2026/09/19_
@@ -222,13 +228,6 @@ _2026/09/13_
 - `修復` 版本日期保持統一的英文格式
 - `修復` 執行時最低宿主版本與 r28c Manifest 要求 (5280) 保持一致
 - `優化` 發佈下載檔案產生前校驗 APK 版本, 簽署與完整變體集合
-
-#### v1.1.2
-
-_2026/09/13_
-
-- `優化` 以 NDK r28c (28.2.13676358, Clang 19.0.1) 重新構建 4 個 ABI 的 `libopencv_java4.so`, 保持 16 KB `PT_LOAD` 對齊, 且 RELRO 段末尾之後不再與可寫資料共用記憶體頁; provenance 清單, 構建門禁與 README 同步更新為 r28c
-- `優化` 最低宿主版本提升至 build 5280, 該版本起宿主同時接受 r26b 與 r28c 構建的 OpenCV 原生庫
 
 ##### 更多發行歷史可參閱
 

@@ -71,9 +71,9 @@ Le plugin suit une répartition des rôles privilégiant la compatibilité: l'h�
 > Si le plugin n'apparaît pas dans le centre de plugins, mettez d'abord AutoJs6 à jour vers une version récente (build interne 5280 ou ultérieur). Le plugin lui-même prend en charge les appareils sous Android 7.0 (API 24) et versions ultérieures.
 
 <p align="center">
-  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="Le centre de plugins d'AutoJs6 reconnaît OpenCV 1.1.4 et l'affiche comme activé." width="480" />
+  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="Le centre de plugins d'AutoJs6 reconnaît OpenCV 1.1.5 et l'affiche comme activé." width="480" />
 </p>
-<p align="center"><sub>Le centre de plugins d'AutoJs6 reconnaît OpenCV 1.1.4 et l'affiche comme activé.</sub></p>
+<p align="center"><sub>Le centre de plugins d'AutoJs6 reconnaît OpenCV 1.1.5 et l'affiche comme activé.</sub></p>
 
 ******
 
@@ -208,6 +208,12 @@ Les capacités prévues du plugin et leur état d'avancement sont tenus à jour 
 
 ******
 
+#### v1.1.5
+
+_2026/10/04_
+
+- `Amélioration` Les icônes du centre de plugins utilisent les tailles, positions, images claires et sombres et fonds circulaires réglés dans Icon Studio, avec les sources et paramètres permettant de les reproduire
+
 #### v1.1.4
 
 _2026/09/19_
@@ -222,13 +228,6 @@ _2026/09/13_
 - `Correctif` Les dates de version utilisent un format anglais uniforme
 - `Correctif` Aligner la version minimale de l'hôte à l'exécution sur le manifeste r28c (5280)
 - `Amélioration` Validation des versions, signatures et variantes complètes des APK avant la création des fichiers à télécharger
-
-#### v1.1.2
-
-_2026/09/13_
-
-- `Amélioration` Recompilation des 4 binaires `libopencv_java4.so` (un par ABI) avec le NDK r28c (28.2.13676358, Clang 19.0.1), en conservant l'alignement `PT_LOAD` de 16 Ko et une disposition RELRO qui ne partage plus de pages avec des données inscriptibles; le manifeste de provenance, la vérification de compilation et le README ciblent désormais r28c
-- `Amélioration` La version minimale de l'hôte passe au build 5280, premier build acceptant les bibliothèques natives OpenCV compilées avec r26b comme avec r28c
 
 ##### Pour plus d'historique des versions
 
