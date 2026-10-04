@@ -71,9 +71,9 @@ El plugin sigue un reparto de tareas que prioriza la compatibilidad: el host Aut
 > Si el plugin no aparece en el centro de plugins, actualice primero AutoJs6 a una versión reciente (compilación interna 5280 o superior). El propio plugin es compatible con dispositivos con Android 7.0 (API 24) o superior.
 
 <p align="center">
-  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="El centro de complementos de AutoJs6 reconoce OpenCV 1.1.4 y lo muestra habilitado." width="480" />
+  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="El centro de complementos de AutoJs6 reconoce OpenCV 1.1.5 y lo muestra habilitado." width="480" />
 </p>
-<p align="center"><sub>El centro de complementos de AutoJs6 reconoce OpenCV 1.1.4 y lo muestra habilitado.</sub></p>
+<p align="center"><sub>El centro de complementos de AutoJs6 reconoce OpenCV 1.1.5 y lo muestra habilitado.</sub></p>
 
 ******
 
@@ -208,6 +208,12 @@ Las capacidades previstas del plugin y su grado de avance se mantienen como una 
 
 ******
 
+#### v1.1.5
+
+_2026/10/04_
+
+- `Mejora` Los iconos del centro de plugins usan los tamaños, posiciones, imágenes claras y oscuras y fondos circulares ajustados en Icon Studio, conservando fuentes y parámetros reproducibles
+
 #### v1.1.4
 
 _2026/09/19_
@@ -222,13 +228,6 @@ _2026/09/13_
 - `Corrección` Las fechas de versión mantienen un formato uniforme en inglés
 - `Corrección` Alinear la versión mínima del host en ejecución con el requisito del manifiesto r28c (5280)
 - `Mejora` Validación de las versiones, firmas y variantes completas de los APK antes de crear los archivos de descarga
-
-#### v1.1.2
-
-_2026/09/13_
-
-- `Mejora` Se reconstruyeron los 4 binarios `libopencv_java4.so` (uno por ABI) con NDK r28c (28.2.13676358, Clang 19.0.1), manteniendo la alineación `PT_LOAD` de 16 KB y un diseño RELRO que ya no comparte páginas con datos escribibles; el manifiesto de provenance, la verificación de compilación y el README fijan ahora r28c
-- `Mejora` La versión mínima del host sube al build 5280, el primero que acepta bibliotecas nativas de OpenCV compiladas tanto con r26b como con r28c
 
 ##### Para ver más historial de versiones
 
