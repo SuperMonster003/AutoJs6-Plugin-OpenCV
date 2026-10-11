@@ -39,7 +39,7 @@
     },
     "backgrounds": {
       "day": "transparent",
-      "night": "#303030"
+      "night": "transparent"
     }
   },
   "baseline": {
