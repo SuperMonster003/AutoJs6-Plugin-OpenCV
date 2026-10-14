@@ -4,6 +4,8 @@
 
 本文档是 OpenCV 插件从"单版本原生运行时"逐步演进为"可持续演进, 可自助诊断, 可独立复核"的运行时交付方案的执行清单. 每个条目只有在代码/测试与可验证的验收条件同时满足后才可勾选.
 
+关联记录 (2026-10-15): MCP Server 插件路线图 (`D:/idea-projects/AutoJs6-Plugin-MCP-Server/ROADMAP.md`) 的 P12 计划让本插件在以后新增一个在自身进程运行的工具服务, 实现宿主的插件自描述工具契约 (`plugin-api/plugin-tool-api`), 提供找图, 找色等工具, 供 MCP, Agent 与脚本 API `plugins.tools` 使用 (决策 D36 / D41). 这是宿主 `docs/dev/opencv-ocr-runtime-decoupling-roadmap.md` 的 D1 / D8 的有意例外; 宿主 images 模块加载本插件运行时的方式不变. 该工作在 P12 契约封版之后进行, 届时在本路线图另立条目.
+
 ## 状态与证据规则
 
 - `[x]`: 已完成, 且本仓库存在可复核证据 (代码, 测试, 脚本或生成产物).
