@@ -1,45 +1,43 @@
-The OpenCV Plugin supplies the OpenCV 4.8.0 native runtime that powers image processing in AutoJs6. Image APIs such as image finding, color detection, and template matching all rely on OpenCV for their computation; once this plugin is installed, an AutoJs6 host with pluggable OpenCV support can use these image features normally, with no extra setup in scripts.
+The OpenCV plugin provides the OpenCV 4.8.0 native runtime that AutoJs6 needs for image processing. Image features of AutoJs6 such as finding images, finding colors and template matching all rely on it; once the plugin is enabled, AutoJs6 loads it automatically when needed and scripts need no changes.
 
-### Usage
+### Getting started
 
-1. Download the plugin APK matching the device from the [Releases](https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/releases) page and install it on the device running AutoJs6; when unsure, pick the `universal` package or see `Choosing an APK` below.
-2. Open the AutoJs6 plugin center and confirm that the `OpenCV` plugin is recognized and enabled.
-3. Write and run scripts as usual: whenever a script uses image APIs, AutoJs6 loads the OpenCV native library from the plugin automatically; script code needs no changes.
-4. After updating or reinstalling the plugin, fully exit and restart AutoJs6 before running image scripts again so the new native library takes effect.
+1. Make sure this plugin is enabled in the AutoJs6 Plugin Center.
+2. Run the first script below. An output of the OpenCV version means the plugin is working.
+3. From then on, write and run scripts that use image features as usual, without extra setup.
 
-If the plugin does not show up in the plugin center, upgrade AutoJs6 to a recent version first (internal build 5280 or above). The plugin itself supports devices running Android 7.0 (API 24) and above.
+### Using it in scripts
 
-### Choosing an APK
+The following script loads OpenCV and prints its version, which confirms that the plugin is working:
 
-Each release ships 5 APKs that differ only in which native library architectures they bundle:
-
-| Package | Best for |
-|---|---|
-| `arm64-v8a` | The vast majority of modern Android phones and tablets (64-bit ARM); the first choice |
-| `armeabi-v7a` | Older 32-bit ARM devices |
-| `x86_64` | 64-bit x86 emulators and a few x86 devices |
-| `x86` | 32-bit x86 emulators and a few x86 devices |
-| `universal` | Bundles all 4 architectures and is the largest; works on any device and is the safe pick when unsure |
-
-Install the `universal` plugin package when using the AutoJs6 APK Builder to package applications for multiple architectures: a single-ABI plugin can supply OpenCV only for its own architecture. If a single-ABI package that does not match the device was installed by mistake, the plugin cannot provide a usable native library; switching to the `universal` package resolves it.
-
-### Quick Self-check
-
-After confirming that OpenCV appears enabled in the AutoJs6 plugin center and restarting AutoJs6, run this script. `images.initOpenCvIfNeeded()` exercises plugin discovery, compatibility checks, and native loading instead of inspecting metadata only:
-
-```javascript
+```js
 images.initOpenCvIfNeeded();
-
-const Build = android.os.Build;
-const Process = android.os.Process;
-const Core = org.opencv.core.Core;
-const processAbis = Process.is64Bit()
-    ? Build.SUPPORTED_64_BIT_ABIS
-    : Build.SUPPORTED_32_BIT_ABIS;
-const processAbi = processAbis.length > 0 ? processAbis[0] : "unknown";
-
-console.log("OpenCV version: " + Core.getVersionString());
-console.log("Process ABI: " + processAbi);
+console.log("OpenCV version: " + org.opencv.core.Core.getVersionString());
 ```
 
-Success prints `OpenCV version: 4.8.0` and a process ABI such as `arm64-v8a`. If loading fails, check these in order: install the `universal` package, update AutoJs6 to internal build 5280 or newer, then fully exit and restart AutoJs6.
+Image features are written as before, for example finding the position of a button in a screenshot:
+
+```js
+let point = images.findPointByImage("./screen.png", "./button.png", { threshold: 0.9 });
+console.log(point);
+```
+
+- Image methods that rely on OpenCV load it automatically, so there is no need to call `images.initOpenCvIfNeeded()` first.
+- Scripts can also use the OpenCV Java classes in the `org.opencv` package directly, such as `org.opencv.core.Core` and `org.opencv.imgproc.Imgproc`; call `images.initOpenCvIfNeeded()` before using them.
+
+### Requirements
+
+- Android 7.0 or later, AutoJs6 6.8.0 or later.
+- The plugin has no interface or launcher icon. AutoJs6 calls it in the background, and it needs no extra permissions.
+
+### FAQ
+
+**Why the old version is still in use after updating the plugin**
+
+Once loaded, OpenCV stays in the AutoJs6 process, so updating the plugin does not replace the version in use. Exit AutoJs6 completely and start it again, and the new version takes effect.
+
+**Requirements for building apps for several architectures**
+
+When AutoJs6 builds an app, OpenCV comes from this plugin. The Plugin Center installs the version for the architecture of this device, which can only provide OpenCV for that architecture; to build apps for several architectures, install the `universal` package with all architectures from the releases on the project homepage instead.
+
+See [AutoJs6 documentation > Images](https://docs.autojs6.com/#/image) for image features, and the [project homepage](https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV) for other information.

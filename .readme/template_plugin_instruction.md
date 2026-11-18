@@ -1,42 +1,33 @@
-{{ p_introduction_what }}
+{{ instruction_p_what }}
 
-### {{ h3_usage }}
+### {{ instruction_h3_start }}
 
-{{ placeholder_usage_steps }}
+{{ placeholder_instruction_start_steps }}
 
-{{ p_usage_note }}
+### {{ instruction_h3_script }}
 
-### {{ h3_choose_apk }}
+{{ instruction_p_script }}
 
-{{ p_choose_apk_intro }}:
-
-| {{ th_apk_variant }} | {{ th_apk_target }} |
-|---|---|
-| `arm64-v8a` | {{ td_abi_arm64 }} |
-| `armeabi-v7a` | {{ td_abi_arm32 }} |
-| `x86_64` | {{ td_abi_x86_64 }} |
-| `x86` | {{ td_abi_x86 }} |
-| `universal` | {{ td_abi_universal }} |
-
-{{ p_choose_apk_note }}
-
-### {{ h3_self_check }}
-
-{{ p_self_check_intro }}:
-
-```javascript
+```js
 images.initOpenCvIfNeeded();
-
-const Build = android.os.Build;
-const Process = android.os.Process;
-const Core = org.opencv.core.Core;
-const processAbis = Process.is64Bit()
-    ? Build.SUPPORTED_64_BIT_ABIS
-    : Build.SUPPORTED_32_BIT_ABIS;
-const processAbi = processAbis.length > 0 ? processAbis[0] : "unknown";
-
-console.log("OpenCV version: " + Core.getVersionString());
-console.log("Process ABI: " + processAbi);
+console.log("OpenCV version: " + org.opencv.core.Core.getVersionString());
 ```
 
-{{ p_self_check_result }}
+{{ instruction_p_script_find }}
+
+```js
+let point = images.findPointByImage("./screen.png", "./button.png", { threshold: 0.9 });
+console.log(point);
+```
+
+{{ placeholder_instruction_script_notes }}
+
+### {{ instruction_h3_requirements }}
+
+{{ placeholder_instruction_requirements }}
+
+### {{ instruction_h3_faq }}
+
+{{ placeholder_instruction_faq }}
+
+{{ instruction_p_more }}

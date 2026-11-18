@@ -1,45 +1,43 @@
-OpenCV 插件 (OpenCV Plugin) 为 AutoJs6 提供图像处理所需的 OpenCV 4.8.0 原生运行时. AutoJs6 的找图, 找色, 模板匹配等图像 API 都依赖 OpenCV 完成运算; 安装本插件后, 支持插件化 OpenCV 的 AutoJs6 即可正常使用这些图像功能, 脚本无需任何额外配置.
+OpenCV 插件为 AutoJs6 提供图像处理所需的 OpenCV 4.8.0 原生运行库. AutoJs6 的找图, 找色, 模板匹配等图像功能都依赖它完成运算; 插件启用后由 AutoJs6 在需要时自动加载, 脚本无需改动.
 
-### 使用方法
+### 开始使用
 
-1. 从 [Releases](https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/releases) 页面下载与设备匹配的插件 APK 并安装到运行 AutoJs6 的设备上; 拿不准选哪个时, 可直接选 `universal` 包, 或参考下方 `如何选择安装包`.
-2. 打开 AutoJs6 的插件中心, 确认 `OpenCV` 插件已被识别并处于启用状态.
-3. 像平时一样编写和运行脚本: 脚本用到图像 API 时, AutoJs6 会自动加载插件提供的 OpenCV 原生库, 脚本代码无需任何改动.
-4. 更新或重装插件后, 先完全退出并重启 AutoJs6, 再继续运行图像相关脚本, 以确保新版本原生库生效.
+1. 确认 AutoJs6 插件中心里本插件已启用.
+2. 运行下文的第一段脚本, 输出 OpenCV 的版本号即表示插件已生效.
+3. 之后像平时一样编写和运行用到图像功能的脚本, 无需额外配置.
 
-若插件中心未显示该插件, 请先将 AutoJs6 升级到较新版本 (内部版本号 5280 及以上). 插件自身支持 Android 7.0 (API 24) 及以上的设备.
+### 在脚本中使用
 
-### 如何选择安装包
+以下脚本加载 OpenCV 并输出其版本, 可用于确认插件已生效:
 
-每个发行版本包含 5 个 APK, 差别仅在于内置了哪些架构的原生库:
-
-| 安装包 | 适用对象 |
-|---|---|
-| `arm64-v8a` | 绝大多数现代 Android 手机与平板 (64 位 ARM), 优先选择 |
-| `armeabi-v7a` | 较早期的 32 位 ARM 设备 |
-| `x86_64` | 64 位 x86 模拟器与少数 x86 设备 |
-| `x86` | 32 位 x86 模拟器与少数 x86 设备 |
-| `universal` | 内置全部 4 种架构, 体积最大; 适用于任何设备, 也是拿不准架构时的稳妥选择 |
-
-如需使用 AutoJs6 的 APK 构建器打包面向多种架构的应用, 必须安装 `universal` 插件包: 单架构插件只能为其自身架构提供 OpenCV. 若误装了与设备架构不匹配的单架构包, 插件将无法提供可用的原生库, 换装 `universal` 包即可解决.
-
-### 快速自检
-
-确认 AutoJs6 插件中心已显示并启用 OpenCV, 重启 AutoJs6 后运行以下脚本. `images.initOpenCvIfNeeded()` 会实际触发插件发现, 兼容性校验与原生库加载, 而不只是读取元数据:
-
-```javascript
+```js
 images.initOpenCvIfNeeded();
-
-const Build = android.os.Build;
-const Process = android.os.Process;
-const Core = org.opencv.core.Core;
-const processAbis = Process.is64Bit()
-    ? Build.SUPPORTED_64_BIT_ABIS
-    : Build.SUPPORTED_32_BIT_ABIS;
-const processAbi = processAbis.length > 0 ? processAbis[0] : "unknown";
-
-console.log("OpenCV version: " + Core.getVersionString());
-console.log("Process ABI: " + processAbi);
+console.log("OpenCV version: " + org.opencv.core.Core.getVersionString());
 ```
 
-成功时会输出 `OpenCV version: 4.8.0` 与 `arm64-v8a` 等进程 ABI. 若加载失败, 请依次排查: 换装 `universal` 包, 将 AutoJs6 升级到内部版本号 5280 或更高版本, 最后完全退出并重启 AutoJs6.
+图像功能的写法与以往相同, 例如在截图中查找按钮的位置:
+
+```js
+let point = images.findPointByImage("./screen.png", "./button.png", { threshold: 0.9 });
+console.log(point);
+```
+
+- 依赖 OpenCV 的图像方法会自动加载 OpenCV, 不必先调用 `images.initOpenCvIfNeeded()`.
+- 脚本也可以直接使用 `org.opencv` 包中的 OpenCV Java 类, 例如 `org.opencv.core.Core` 与 `org.opencv.imgproc.Imgproc`; 使用前先调用 `images.initOpenCvIfNeeded()`.
+
+### 运行要求
+
+- Android 7.0 或更高版本, AutoJs6 6.8.0 或更高版本.
+- 插件没有界面与启动器图标, 由 AutoJs6 在后台调用, 不需要额外权限.
+
+### 常见问题
+
+**更新插件后仍在使用旧版本的原因**
+
+OpenCV 一旦加载就会随 AutoJs6 进程保留, 更新插件不会替换正在使用的旧版本. 完全退出并重新启动 AutoJs6 后, 新版本即可生效.
+
+**打包包含多种架构的应用时的要求**
+
+AutoJs6 打包应用时, OpenCV 由本插件提供. 插件中心安装的是与本机架构对应的版本, 只能提供该架构的 OpenCV; 打包面向多种架构的应用时, 请改装项目主页发行版本中包含全部架构的 `universal` 安装包.
+
+图像功能的用法见 [AutoJs6 文档 > 图像](https://docs.autojs6.com/#/image), 其他信息见 [项目主页](https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV).

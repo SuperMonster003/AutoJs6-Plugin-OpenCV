@@ -104,5 +104,36 @@
   "h3_links": "リンク",
   "text_link_autojs6_docs": "AutoJs6 ドキュメント",
   "text_link_opencv_official": "OpenCV 公式サイト",
-  "text_link_opencv_source": "OpenCV 4.8.0 ソースコード"
+  "text_link_opencv_source": "OpenCV 4.8.0 ソースコード",
+  "instruction_p_what": "OpenCV プラグインは AutoJs6 の画像処理に必要な OpenCV 4.8.0 のネイティブランタイムを提供します. AutoJs6 の画像検索, 色検索, テンプレートマッチングなどの画像機能はこれに依存しています. プラグインを有効にすると AutoJs6 が必要に応じて自動で読み込むため, スクリプトを変更する必要はありません.",
+  "instruction_h3_start": "はじめに",
+  "instruction_start_steps": [
+    "AutoJs6 のプラグインセンターで本プラグインが有効になっていることを確認します.",
+    "以下の最初のスクリプトを実行し, OpenCV のバージョンが出力されればプラグインは動作しています.",
+    "その後は, 画像機能を使うスクリプトをいつもどおり作成して実行できます. 追加の設定は不要です."
+  ],
+  "instruction_h3_script": "スクリプトでの使い方",
+  "instruction_p_script": "次のスクリプトは OpenCV を読み込んでバージョンを出力し, プラグインが動作していることを確認できます:",
+  "instruction_p_script_find": "画像機能の書き方はこれまでと同じです. 例えばスクリーンショットからボタンの位置を探します:",
+  "instruction_script_notes": [
+    "OpenCV に依存する画像メソッドは OpenCV を自動で読み込むため, 先に `images.initOpenCvIfNeeded()` を呼び出す必要はありません.",
+    "スクリプトから `org.opencv` パッケージの OpenCV Java クラス (例えば `org.opencv.core.Core` や `org.opencv.imgproc.Imgproc`) を直接使用することもできます. 使用する前に `images.initOpenCvIfNeeded()` を呼び出してください."
+  ],
+  "instruction_h3_requirements": "動作要件",
+  "instruction_requirements": [
+    "Android {{ min_android_version }} 以降, AutoJs6 6.8.0 以降.",
+    "プラグインには画面もランチャーアイコンもなく, AutoJs6 がバックグラウンドで呼び出します. 追加の権限は不要です."
+  ],
+  "instruction_h3_faq": "よくある質問",
+  "instruction_faq": [
+    {
+      "q": "プラグインを更新しても古いバージョンが使われる理由",
+      "a": "OpenCV は一度読み込まれると AutoJs6 のプロセスに残るため, プラグインを更新しても使用中のバージョンは置き換わりません. AutoJs6 を完全に終了して再起動すると, 新しいバージョンが有効になります."
+    },
+    {
+      "q": "複数のアーキテクチャ向けにアプリをパッケージ化する場合の要件",
+      "a": "AutoJs6 がアプリをパッケージ化するとき, OpenCV は本プラグインから提供されます. プラグインセンターがインストールするのはこの端末のアーキテクチャ向けの版で, そのアーキテクチャの OpenCV しか提供できません. 複数のアーキテクチャ向けにパッケージ化するには, プロジェクトホームページのリリースにある全アーキテクチャ入りの `universal` パッケージを代わりにインストールしてください."
+    }
+  ],
+  "instruction_p_more": "画像機能の使い方は [AutoJs6 ドキュメント > 画像]({{ autojs6_docs_url }}/#/image) を, その他の情報は [プロジェクトホームページ]({{ repo_url }}) を参照してください."
 }

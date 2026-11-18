@@ -1,45 +1,43 @@
-OpenCV プラグイン (OpenCV Plugin) は, AutoJs6 の画像処理に必要な OpenCV 4.8.0 ネイティブランタイムを提供します. AutoJs6 の画像検索, 色検出, テンプレートマッチングなどの画像 API はいずれも OpenCV による演算に依存しています. 本プラグインをインストールすると, プラグイン化された OpenCV に対応する AutoJs6 はこれらの画像機能をそのまま利用でき, スクリプト側の追加設定は一切不要です.
+OpenCV プラグインは AutoJs6 の画像処理に必要な OpenCV 4.8.0 のネイティブランタイムを提供します. AutoJs6 の画像検索, 色検索, テンプレートマッチングなどの画像機能はこれに依存しています. プラグインを有効にすると AutoJs6 が必要に応じて自動で読み込むため, スクリプトを変更する必要はありません.
 
-### 使い方
+### はじめに
 
-1. [Releases](https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/releases) ページから端末に合ったプラグイン APK をダウンロードし, AutoJs6 が動作する端末にインストールします. どれを選ぶか迷う場合は `universal` パッケージを選ぶか, 下記の `インストールパッケージの選び方` を参照してください.
-2. AutoJs6 のプラグインセンターを開き, `OpenCV` プラグインが認識され有効になっていることを確認します.
-3. 普段どおりにスクリプトを作成して実行します: スクリプトが画像 API を使用すると, AutoJs6 がプラグインの提供する OpenCV ネイティブライブラリを自動的にロードするため, スクリプトコードの変更は一切不要です.
-4. プラグインの更新や再インストールの後は, まず AutoJs6 を完全に終了して再起動してから画像関連のスクリプトを実行し, 新しいバージョンのネイティブライブラリを確実に有効にしてください.
+1. AutoJs6 のプラグインセンターで本プラグインが有効になっていることを確認します.
+2. 以下の最初のスクリプトを実行し, OpenCV のバージョンが出力されればプラグインは動作しています.
+3. その後は, 画像機能を使うスクリプトをいつもどおり作成して実行できます. 追加の設定は不要です.
 
-プラグインセンターにこのプラグインが表示されない場合は, まず AutoJs6 を新しいバージョン (内部バージョンコード 5280 以上) に更新してください. プラグイン自体は Android 7.0 (API 24) 以上の端末に対応しています.
+### スクリプトでの使い方
 
-### インストールパッケージの選び方
+次のスクリプトは OpenCV を読み込んでバージョンを出力し, プラグインが動作していることを確認できます:
 
-各リリースには 5 つの APK が含まれ, 違いは同梱されるネイティブライブラリのアーキテクチャだけです:
-
-| パッケージ | 適用対象 |
-|---|---|
-| `arm64-v8a` | 現代の Android スマートフォンとタブレットの大多数 (64 ビット ARM). 第一の選択肢 |
-| `armeabi-v7a` | 比較的古い 32 ビット ARM 端末 |
-| `x86_64` | 64 ビット x86 エミュレーターと一部の x86 端末 |
-| `x86` | 32 ビット x86 エミュレーターと一部の x86 端末 |
-| `universal` | 4 種類すべてのアーキテクチャを同梱しサイズは最大. あらゆる端末で動作し, アーキテクチャが分からないときの無難な選択肢 |
-
-AutoJs6 の APK Builder で複数アーキテクチャ向けのアプリをパッケージ化する場合は, `universal` プラグインパッケージのインストールが必須です: 単一アーキテクチャのプラグインは自身のアーキテクチャ用の OpenCV しか提供できません. 端末のアーキテクチャに合わない単一アーキテクチャパッケージを誤ってインストールした場合, プラグインは利用可能なネイティブライブラリを提供できませんが, `universal` パッケージに入れ替えれば解決します.
-
-### クイックセルフチェック
-
-AutoJs6 のプラグインセンターで OpenCV が有効と表示されることを確認して AutoJs6 を再起動した後, 次のスクリプトを実行してください. `images.initOpenCvIfNeeded()` はメタデータの確認だけでなく, プラグイン検出, 互換性検証, ネイティブ読み込みを実際に行います:
-
-```javascript
+```js
 images.initOpenCvIfNeeded();
-
-const Build = android.os.Build;
-const Process = android.os.Process;
-const Core = org.opencv.core.Core;
-const processAbis = Process.is64Bit()
-    ? Build.SUPPORTED_64_BIT_ABIS
-    : Build.SUPPORTED_32_BIT_ABIS;
-const processAbi = processAbis.length > 0 ? processAbis[0] : "unknown";
-
-console.log("OpenCV version: " + Core.getVersionString());
-console.log("Process ABI: " + processAbi);
+console.log("OpenCV version: " + org.opencv.core.Core.getVersionString());
 ```
 
-成功すると `OpenCV version: 4.8.0` と `arm64-v8a` などのプロセス ABI が表示されます. 読み込みに失敗した場合は, `universal` パッケージのインストール, AutoJs6 の内部ビルド 5280 以降への更新, AutoJs6 の完全終了と再起動の順で確認してください.
+画像機能の書き方はこれまでと同じです. 例えばスクリーンショットからボタンの位置を探します:
+
+```js
+let point = images.findPointByImage("./screen.png", "./button.png", { threshold: 0.9 });
+console.log(point);
+```
+
+- OpenCV に依存する画像メソッドは OpenCV を自動で読み込むため, 先に `images.initOpenCvIfNeeded()` を呼び出す必要はありません.
+- スクリプトから `org.opencv` パッケージの OpenCV Java クラス (例えば `org.opencv.core.Core` や `org.opencv.imgproc.Imgproc`) を直接使用することもできます. 使用する前に `images.initOpenCvIfNeeded()` を呼び出してください.
+
+### 動作要件
+
+- Android 7.0 以降, AutoJs6 6.8.0 以降.
+- プラグインには画面もランチャーアイコンもなく, AutoJs6 がバックグラウンドで呼び出します. 追加の権限は不要です.
+
+### よくある質問
+
+**プラグインを更新しても古いバージョンが使われる理由**
+
+OpenCV は一度読み込まれると AutoJs6 のプロセスに残るため, プラグインを更新しても使用中のバージョンは置き換わりません. AutoJs6 を完全に終了して再起動すると, 新しいバージョンが有効になります.
+
+**複数のアーキテクチャ向けにアプリをパッケージ化する場合の要件**
+
+AutoJs6 がアプリをパッケージ化するとき, OpenCV は本プラグインから提供されます. プラグインセンターがインストールするのはこの端末のアーキテクチャ向けの版で, そのアーキテクチャの OpenCV しか提供できません. 複数のアーキテクチャ向けにパッケージ化するには, プロジェクトホームページのリリースにある全アーキテクチャ入りの `universal` パッケージを代わりにインストールしてください.
+
+画像機能の使い方は [AutoJs6 ドキュメント > 画像](https://docs.autojs6.com/#/image) を, その他の情報は [プロジェクトホームページ](https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV) を参照してください.
