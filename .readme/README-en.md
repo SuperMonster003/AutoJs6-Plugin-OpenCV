@@ -304,7 +304,7 @@ Project code is licensed under the [Mozilla Public License 2.0](https://github.c
 
 ******
 
-- AutoJs6 documentation: https://docs.autojs6.com
+- AutoJs6 documentation: https://supermonster003.github.io/AutoJs6-Documentation
 - OpenCV official website: https://opencv.org
 - OpenCV 4.8.0 source: https://github.com/opencv/opencv/tree/4.8.0
 

@@ -40,4 +40,4 @@ console.log(point);
 
 عندما يحزم AutoJs6 تطبيقا يأتي OpenCV من هذا المكون. يثبت مركز الإضافات الإصدار الخاص بمعمارية هذا الجهاز, ولا يوفر OpenCV إلا لهذه المعمارية; ولحزم تطبيقات لعدة معماريات ثبّت بدلا منه حزمة `universal` التي تضم كل المعماريات من إصدارات صفحة المشروع.
 
-راجع [وثائق AutoJs6 > الصور](https://docs.autojs6.com/#/image) لميزات الصور, و [صفحة المشروع](https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV) لمعلومات أخرى.
+راجع [وثائق AutoJs6 > الصور](https://supermonster003.github.io/AutoJs6-Documentation/#/image) لميزات الصور, و [صفحة المشروع](https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV) لمعلومات أخرى.

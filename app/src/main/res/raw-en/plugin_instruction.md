@@ -40,4 +40,4 @@ Once loaded, OpenCV stays in the AutoJs6 process, so updating the plugin does no
 
 When AutoJs6 builds an app, OpenCV comes from this plugin. The Plugin Center installs the version for the architecture of this device, which can only provide OpenCV for that architecture; to build apps for several architectures, install the `universal` package with all architectures from the releases on the project homepage instead.
 
-See [AutoJs6 documentation > Images](https://docs.autojs6.com/#/image) for image features, and the [project homepage](https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV) for other information.
+See [AutoJs6 documentation > Images](https://supermonster003.github.io/AutoJs6-Documentation/#/image) for image features, and the [project homepage](https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV) for other information.

@@ -304,7 +304,7 @@ app/src/main/res/raw-*/plugin_instruction.md
 
 ******
 
-- AutoJs6 文件: https://docs.autojs6.com
+- AutoJs6 文件: https://supermonster003.github.io/AutoJs6-Documentation
 - OpenCV 官方網站: https://opencv.org
 - OpenCV 4.8.0 源代碼: https://github.com/opencv/opencv/tree/4.8.0
 

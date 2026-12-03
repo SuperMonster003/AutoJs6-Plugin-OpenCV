@@ -304,7 +304,7 @@ app/src/main/res/raw-*/plugin_instruction.md
 
 ******
 
-- Документация AutoJs6: https://docs.autojs6.com
+- Документация AutoJs6: https://supermonster003.github.io/AutoJs6-Documentation
 - Официальный сайт OpenCV: https://opencv.org
 - Исходный код OpenCV 4.8.0: https://github.com/opencv/opencv/tree/4.8.0
 

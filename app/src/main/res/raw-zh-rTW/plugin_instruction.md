@@ -40,4 +40,4 @@ OpenCV 一旦載入就會隨 AutoJs6 程序保留, 更新外掛不會替換正�
 
 AutoJs6 封裝應用程式時, OpenCV 由本外掛提供. 外掛中心安裝的是與本機架構對應的版本, 只能提供該架構的 OpenCV; 封裝支援多種架構的應用程式時, 請改裝專案主頁發行版本中包含全部架構的 `universal` 安裝檔.
 
-影像功能的用法見 [AutoJs6 文件 > 影像](https://docs.autojs6.com/#/image), 其他資訊見 [專案主頁](https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV).
+影像功能的用法見 [AutoJs6 文件 > 影像](https://supermonster003.github.io/AutoJs6-Documentation/#/image), 其他資訊見 [專案主頁](https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV).

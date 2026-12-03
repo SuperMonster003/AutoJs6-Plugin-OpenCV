@@ -40,4 +40,4 @@ OpenCV 一旦載入就會隨 AutoJs6 進程保留, 更新插件不會替換正�
 
 AutoJs6 打包應用時, OpenCV 由本插件提供. 插件中心安裝的是與本機架構對應的版本, 只能提供該架構的 OpenCV; 打包面向多種架構的應用時, 請改裝項目主頁發行版本中包含全部架構的 `universal` 安裝包.
 
-圖像功能的用法見 [AutoJs6 文檔 > 圖像](https://docs.autojs6.com/#/image), 其他資訊見 [項目主頁](https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV).
+圖像功能的用法見 [AutoJs6 文檔 > 圖像](https://supermonster003.github.io/AutoJs6-Documentation/#/image), 其他資訊見 [項目主頁](https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV).

@@ -304,7 +304,7 @@ Le code du projet est distribué sous la [Mozilla Public License 2.0](https://gi
 
 ******
 
-- Documentation AutoJs6: https://docs.autojs6.com
+- Documentation AutoJs6: https://supermonster003.github.io/AutoJs6-Documentation
 - Site officiel d'OpenCV: https://opencv.org
 - Code source d'OpenCV 4.8.0: https://github.com/opencv/opencv/tree/4.8.0
 

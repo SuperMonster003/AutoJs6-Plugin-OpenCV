@@ -40,4 +40,4 @@ OpenCV は一度読み込まれると AutoJs6 のプロセスに残るため, �
 
 AutoJs6 がアプリをパッケージ化するとき, OpenCV は本プラグインから提供されます. プラグインセンターがインストールするのはこの端末のアーキテクチャ向けの版で, そのアーキテクチャの OpenCV しか提供できません. 複数のアーキテクチャ向けにパッケージ化するには, プロジェクトホームページのリリースにある全アーキテクチャ入りの `universal` パッケージを代わりにインストールしてください.
 
-画像機能の使い方は [AutoJs6 ドキュメント > 画像](https://docs.autojs6.com/#/image) を, その他の情報は [プロジェクトホームページ](https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV) を参照してください.
+画像機能の使い方は [AutoJs6 ドキュメント > 画像](https://supermonster003.github.io/AutoJs6-Documentation/#/image) を, その他の情報は [プロジェクトホームページ](https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV) を参照してください.

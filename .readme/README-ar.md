@@ -304,7 +304,7 @@ app/src/main/res/raw-*/plugin_instruction.md
 
 ******
 
-- وثائق AutoJs6: https://docs.autojs6.com
+- وثائق AutoJs6: https://supermonster003.github.io/AutoJs6-Documentation
 - الموقع الرسمي لـ OpenCV: https://opencv.org
 - الشفرة المصدرية لـ OpenCV 4.8.0: https://github.com/opencv/opencv/tree/4.8.0
 

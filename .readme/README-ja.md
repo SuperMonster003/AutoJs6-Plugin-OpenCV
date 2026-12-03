@@ -304,7 +304,7 @@ app/src/main/res/raw-*/plugin_instruction.md
 
 ******
 
-- AutoJs6 ドキュメント: https://docs.autojs6.com
+- AutoJs6 ドキュメント: https://supermonster003.github.io/AutoJs6-Documentation
 - OpenCV 公式サイト: https://opencv.org
 - OpenCV 4.8.0 ソースコード: https://github.com/opencv/opencv/tree/4.8.0
 

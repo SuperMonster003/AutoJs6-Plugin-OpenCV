@@ -40,4 +40,4 @@ OpenCV 는 한 번 불러오면 AutoJs6 프로세스에 남아 있으므로 플�
 
 AutoJs6 가 앱을 패키징할 때 OpenCV 는 이 플러그인에서 제공됩니다. 플러그인 센터는 이 기기의 아키텍처에 맞는 버전을 설치하며, 이 버전은 해당 아키텍처의 OpenCV 만 제공합니다. 여러 아키텍처용 앱을 패키징하려면 프로젝트 홈페이지의 릴리스에서 모든 아키텍처가 들어 있는 `universal` 패키지를 대신 설치하세요.
 
-이미지 기능의 사용법은 [AutoJs6 문서 > 이미지](https://docs.autojs6.com/#/image) 를, 기타 정보는 [프로젝트 홈페이지](https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV) 를 참고하세요.
+이미지 기능의 사용법은 [AutoJs6 문서 > 이미지](https://supermonster003.github.io/AutoJs6-Documentation/#/image) 를, 기타 정보는 [프로젝트 홈페이지](https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV) 를 참고하세요.
