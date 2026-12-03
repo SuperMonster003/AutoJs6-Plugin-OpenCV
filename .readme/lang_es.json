@@ -67,7 +67,7 @@
     },
     {
       "q": "¿Por qué OpenCV 4.8.0 y no una versión más reciente?",
-      "a": "La biblioteca nativa debe coincidir exactamente con la API Java de OpenCV conservada por el host (verificado mediante una huella SHA-256), por lo que la versión de OpenCV queda fijada por el contrato entre host y plugin. Las versiones más recientes de OpenCV llegarán como nuevas variantes cuando el host las admita; consulte [ROADMAP.md]({{ roadmap_url }}) para seguir el progreso."
+      "a": "La biblioteca nativa debe coincidir exactamente con la API Java de OpenCV conservada por el host (verificado mediante una huella SHA-256), por lo que la versión de OpenCV queda fijada por el contrato entre host y plugin."
     }
   ],
   "h3_security": "Permisos y seguridad",
@@ -85,7 +85,7 @@
   "p_contract_service": "Un mismo servicio `OpenCvPluginInfoService` responde a las acciones `org.autojs.plugin.INFO` y `org.autojs.plugin.OPENCV`, cada una con la categoría `opencv-runtime`; la interfaz Binder es `IPluginInfoProvider`, proporcionada por common-plugin-api.",
   "p_abi_reporting": "`PluginInfo.supportedAbis` se calcula dinámicamente a partir de las entradas de biblioteca nativa de OpenCV realmente presentes en el APK instalado: un paquete de una sola ABI informa solo de su propia arquitectura, mientras que el paquete `universal` informa de las 4.",
   "h3_roadmap": "Hoja de ruta",
-  "p_roadmap": "Las capacidades previstas del plugin y su grado de avance se mantienen como una lista marcable en ROADMAP.md, organizada por hitos con criterios de aceptación, y abarcan la compatibilidad con páginas de memoria de 16 KB, la evolución de las versiones de OpenCV, la integración continua y el diagnóstico. Los elementos sin marcar describen intenciones, no capacidades ya publicadas; la discusión mediante Issues es bienvenida.",
+  "p_roadmap": "Las capacidades previstas del plugin y su grado de avance se mantienen como una lista marcable en ROADMAP.md, organizada por hitos con criterios de aceptación, y abarcan la compatibilidad con páginas de memoria de 16 KB, la evolución de las versiones de OpenCV, la integración continua y el diagnóstico. Los elementos sin marcar no se implementaron.",
   "text_link_roadmap": "Ver ROADMAP.md",
   "h3_release_history": "Historial de versiones",
   "h5_for_more_release_history": "Para ver más historial de versiones",

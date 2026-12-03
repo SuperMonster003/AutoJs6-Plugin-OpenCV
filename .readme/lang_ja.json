@@ -67,7 +67,7 @@
     },
     {
       "q": "なぜ提供されるのが OpenCV 4.8.0 で, より新しいバージョンではないのですか?",
-      "a": "プラグインのネイティブライブラリはホストに残された OpenCV Java API と厳密に一致する必要があるため (SHA-256 フィンガープリントで検証), OpenCV のバージョンはホストとプラグインの契約によって固定されています. より新しい OpenCV バージョンはホストの対応後に新しいバリアントとして提供される予定で, 進捗は [ROADMAP.md]({{ roadmap_url }}) で確認できます."
+      "a": "プラグインのネイティブライブラリはホストに残された OpenCV Java API と厳密に一致する必要があるため (SHA-256 フィンガープリントで検証), OpenCV のバージョンはホストとプラグインの契約によって固定されています."
     }
   ],
   "h3_security": "権限とセキュリティ",
@@ -85,7 +85,7 @@
   "p_contract_service": "同一の `OpenCvPluginInfoService` が `org.autojs.plugin.INFO` と `org.autojs.plugin.OPENCV` の 2 つの action に応答し, いずれも `opencv-runtime` category を使用します. Binder インターフェースは common-plugin-api の `IPluginInfoProvider` です.",
   "p_abi_reporting": "`PluginInfo.supportedAbis` はインストール済み APK に実際に存在する OpenCV ネイティブライブラリのエントリから動的に算出されます: 単一アーキテクチャパッケージは自身のアーキテクチャのみを報告し, `universal` パッケージは 4 種類すべてのアーキテクチャを報告します.",
   "h3_roadmap": "ロードマップ",
-  "p_roadmap": "プラグインの機能計画と進捗は ROADMAP.md でチェック可能なリストとして管理され, マイルストーンごとに整理されて受け入れ条件が付属します. 16 KB メモリページ対応, OpenCV バージョンの進化, 継続的インテグレーション, 診断体験などの方向を扱います. 未チェックの項目は現行バージョンの機能ではなく計画上の意向を示します. Issues での議論参加を歓迎します.",
+  "p_roadmap": "プラグインの機能計画と進捗は ROADMAP.md でチェック可能なリストとして管理され, マイルストーンごとに整理されて受け入れ条件が付属します. 16 KB メモリページ対応, OpenCV バージョンの進化, 継続的インテグレーション, 診断体験などの方向を扱います. 未チェックの項目は実装されていません.",
   "text_link_roadmap": "ROADMAP.md を見る",
   "h3_release_history": "リリース履歴",
   "h5_for_more_release_history": "その他のリリース履歴",

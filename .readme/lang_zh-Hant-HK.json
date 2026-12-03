@@ -67,7 +67,7 @@
     },
     {
       "q": "為什麼提供的是 OpenCV 4.8.0 而不是更新的版本?",
-      "a": "插件的原生庫必須與宿主保留的 OpenCV Java API 嚴格匹配 (通過 SHA-256 指紋核驗), 因此 OpenCV 版本由宿主與插件的契約共同鎖定. 更新的 OpenCV 版本將在宿主支援後以新變體形式跟進, 進展可關注 [ROADMAP.md]({{ roadmap_url }})."
+      "a": "插件的原生庫必須與宿主保留的 OpenCV Java API 嚴格匹配 (通過 SHA-256 指紋核驗), 因此 OpenCV 版本由宿主與插件的契約共同鎖定."
     }
   ],
   "h3_security": "權限與安全",
@@ -85,7 +85,7 @@
   "p_contract_service": "同一個 `OpenCvPluginInfoService` 響應 `org.autojs.plugin.INFO` 與 `org.autojs.plugin.OPENCV` 兩個 action, 均使用 `opencv-runtime` category; Binder 介面為 common-plugin-api 的 `IPluginInfoProvider`.",
   "p_abi_reporting": "`PluginInfo.supportedAbis` 依據已安裝 APK 中實際存在的 OpenCV 原生庫條目動態計算: 單架構包只上報自身架構, `universal` 包上報全部 4 種架構.",
   "h3_roadmap": "開發路線圖",
-  "p_roadmap": "插件的能力規劃與完成情況以可勾選清單維護在 ROADMAP.md 中, 按里程碑組織並附驗收條件, 涵蓋 16 KB 記憶體分頁適配, OpenCV 版本演進, 持續整合與診斷體驗等方向. 未勾選條目表示規劃意向而非目前版本能力, 歡迎通過 Issues 參與討論.",
+  "p_roadmap": "插件的能力規劃與完成情況以可勾選清單維護在 ROADMAP.md 中, 按里程碑組織並附驗收條件, 涵蓋 16 KB 記憶體分頁適配, OpenCV 版本演進, 持續整合與診斷體驗等方向. 未勾選條目沒有實施.",
   "text_link_roadmap": "查看 ROADMAP.md",
   "h3_release_history": "發行歷史",
   "h5_for_more_release_history": "更多發行歷史可參閱",

@@ -150,7 +150,7 @@ No. Su manifiesto no contiene permisos de red, almacenamiento, cámara ni otros 
 
 #### ¿Por qué OpenCV 4.8.0 y no una versión más reciente?
 
-La biblioteca nativa debe coincidir exactamente con la API Java de OpenCV conservada por el host (verificado mediante una huella SHA-256), por lo que la versión de OpenCV queda fijada por el contrato entre host y plugin. Las versiones más recientes de OpenCV llegarán como nuevas variantes cuando el host las admita; consulte [ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/ROADMAP.md) para seguir el progreso.
+La biblioteca nativa debe coincidir exactamente con la API Java de OpenCV conservada por el host (verificado mediante una huella SHA-256), por lo que la versión de OpenCV queda fijada por el contrato entre host y plugin.
 
 ******
 
@@ -198,7 +198,7 @@ Un mismo servicio `OpenCvPluginInfoService` responde a las acciones `org.autojs.
 
 ******
 
-Las capacidades previstas del plugin y su grado de avance se mantienen como una lista marcable en ROADMAP.md, organizada por hitos con criterios de aceptación, y abarcan la compatibilidad con páginas de memoria de 16 KB, la evolución de las versiones de OpenCV, la integración continua y el diagnóstico. Los elementos sin marcar describen intenciones, no capacidades ya publicadas; la discusión mediante Issues es bienvenida.
+Las capacidades previstas del plugin y su grado de avance se mantienen como una lista marcable en ROADMAP.md, organizada por hitos con criterios de aceptación, y abarcan la compatibilidad con páginas de memoria de 16 KB, la evolución de las versiones de OpenCV, la integración continua y el diagnóstico. Los elementos sin marcar no se implementaron.
 
 - [Ver ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/ROADMAP.md)
 

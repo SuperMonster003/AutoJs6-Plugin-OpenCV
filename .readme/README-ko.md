@@ -150,7 +150,7 @@ AutoJs6의 플러그인 센터를 열어 `OpenCV` 플러그인이 보이면 호�
 
 #### 왜 더 새로운 버전이 아닌 OpenCV 4.8.0을 제공하나요?
 
-플러그인의 네이티브 라이브러리는 호스트에 유지된 OpenCV Java API와 엄격하게 일치해야 하므로 (SHA-256 지문으로 검증), OpenCV 버전은 호스트와 플러그인의 계약에 의해 고정됩니다. 더 새로운 OpenCV 버전은 호스트가 지원한 뒤 새 변형으로 뒤따를 예정이며, 진행 상황은 [ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/ROADMAP.md)에서 확인할 수 있습니다.
+플러그인의 네이티브 라이브러리는 호스트에 유지된 OpenCV Java API와 엄격하게 일치해야 하므로 (SHA-256 지문으로 검증), OpenCV 버전은 호스트와 플러그인의 계약에 의해 고정됩니다.
 
 ******
 
@@ -198,7 +198,7 @@ java api sha-256: 340976552fda3cce525021f0b072427cabf0aa1c786fb80cfc4a3a8105d90b
 
 ******
 
-플러그인의 기능 계획과 완료 상황은 ROADMAP.md에서 체크 가능한 목록으로 관리되며, 마일스톤별로 정리되고 승인 조건이 붙어 있습니다. 16 KB 메모리 페이지 대응, OpenCV 버전 발전, 지속적 통합과 진단 경험 등의 방향을 다룹니다. 체크되지 않은 항목은 현재 버전의 기능이 아니라 계획 의도를 나타냅니다. Issues를 통한 토론 참여를 환영합니다.
+플러그인의 기능 계획과 완료 상황은 ROADMAP.md에서 체크 가능한 목록으로 관리되며, 마일스톤별로 정리되고 승인 조건이 붙어 있습니다. 16 KB 메모리 페이지 대응, OpenCV 버전 발전, 지속적 통합과 진단 경험 등의 방향을 다룹니다. 체크되지 않은 항목은 구현되지 않았습니다.
 
 - [ROADMAP.md 보기](https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/ROADMAP.md)
 

@@ -150,7 +150,7 @@ console.log("Process ABI: " + processAbi);
 
 #### 為什麼提供的是 OpenCV 4.8.0 而不是更新的版本?
 
-外掛的原生程式庫必須與主程式保留的 OpenCV Java API 嚴格相符 (透過 SHA-256 指紋核對), 因此 OpenCV 版本由主程式與外掛的契約共同鎖定. 更新的 OpenCV 版本將在主程式支援後以新變體形式跟進, 進展可關注 [ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/ROADMAP.md).
+外掛的原生程式庫必須與主程式保留的 OpenCV Java API 嚴格相符 (透過 SHA-256 指紋核對), 因此 OpenCV 版本由主程式與外掛的契約共同鎖定.
 
 ******
 
@@ -198,7 +198,7 @@ java api sha-256: 340976552fda3cce525021f0b072427cabf0aa1c786fb80cfc4a3a8105d90b
 
 ******
 
-外掛的能力規劃與完成情況以可勾選清單維護在 ROADMAP.md 中, 依里程碑組織並附驗收條件, 涵蓋 16 KB 記憶體分頁支援, OpenCV 版本演進, 持續整合與診斷體驗等方向. 未勾選條目表示規劃意向而非目前版本能力, 歡迎透過 Issues 參與討論.
+外掛的能力規劃與完成情況以可勾選清單維護在 ROADMAP.md 中, 依里程碑組織並附驗收條件, 涵蓋 16 KB 記憶體分頁支援, OpenCV 版本演進, 持續整合與診斷體驗等方向. 未勾選條目沒有實作.
 
 - [檢視 ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/ROADMAP.md)
 

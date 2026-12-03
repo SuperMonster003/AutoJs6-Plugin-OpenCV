@@ -150,7 +150,7 @@ console.log("Process ABI: " + processAbi);
 
 #### 为什么提供的是 OpenCV 4.8.0 而不是更新的版本?
 
-插件的原生库必须与宿主保留的 OpenCV Java API 严格匹配 (通过 SHA-256 指纹核验), 因此 OpenCV 版本由宿主与插件的契约共同锁定. 更新的 OpenCV 版本将在宿主支持后以新变体形式跟进, 进展可关注 [ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/ROADMAP.md).
+插件的原生库必须与宿主保留的 OpenCV Java API 严格匹配 (通过 SHA-256 指纹核验), 因此 OpenCV 版本由宿主与插件的契约共同锁定.
 
 ******
 
@@ -198,7 +198,7 @@ java api sha-256: 340976552fda3cce525021f0b072427cabf0aa1c786fb80cfc4a3a8105d90b
 
 ******
 
-插件的能力规划与完成情况以可勾选清单维护在 ROADMAP.md 中, 按里程碑组织并附验收条件, 涵盖 16 KB 内存页适配, OpenCV 版本演进, 持续集成与诊断体验等方向. 未勾选条目表示规划意向而非当前版本能力, 欢迎通过 Issues 参与讨论.
+插件的能力规划与完成情况以可勾选清单维护在 ROADMAP.md 中, 按里程碑组织并附验收条件, 涵盖 16 KB 内存页适配, OpenCV 版本演进, 持续集成与诊断体验等方向. 未勾选条目没有实施.
 
 - [查看 ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/ROADMAP.md)
 

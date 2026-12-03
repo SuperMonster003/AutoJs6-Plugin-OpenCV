@@ -67,7 +67,7 @@
     },
     {
       "q": "왜 더 새로운 버전이 아닌 OpenCV 4.8.0을 제공하나요?",
-      "a": "플러그인의 네이티브 라이브러리는 호스트에 유지된 OpenCV Java API와 엄격하게 일치해야 하므로 (SHA-256 지문으로 검증), OpenCV 버전은 호스트와 플러그인의 계약에 의해 고정됩니다. 더 새로운 OpenCV 버전은 호스트가 지원한 뒤 새 변형으로 뒤따를 예정이며, 진행 상황은 [ROADMAP.md]({{ roadmap_url }})에서 확인할 수 있습니다."
+      "a": "플러그인의 네이티브 라이브러리는 호스트에 유지된 OpenCV Java API와 엄격하게 일치해야 하므로 (SHA-256 지문으로 검증), OpenCV 버전은 호스트와 플러그인의 계약에 의해 고정됩니다."
     }
   ],
   "h3_security": "권한과 보안",
@@ -85,7 +85,7 @@
   "p_contract_service": "동일한 `OpenCvPluginInfoService`가 `org.autojs.plugin.INFO`와 `org.autojs.plugin.OPENCV` 두 action에 응답하며, 모두 `opencv-runtime` category를 사용합니다. Binder 인터페이스는 common-plugin-api의 `IPluginInfoProvider`입니다.",
   "p_abi_reporting": "`PluginInfo.supportedAbis`는 설치된 APK에 실제로 존재하는 OpenCV 네이티브 라이브러리 항목을 기준으로 동적으로 계산됩니다: 단일 아키텍처 패키지는 자체 아키텍처만 보고하고, `universal` 패키지는 네 가지 아키텍처를 모두 보고합니다.",
   "h3_roadmap": "로드맵",
-  "p_roadmap": "플러그인의 기능 계획과 완료 상황은 ROADMAP.md에서 체크 가능한 목록으로 관리되며, 마일스톤별로 정리되고 승인 조건이 붙어 있습니다. 16 KB 메모리 페이지 대응, OpenCV 버전 발전, 지속적 통합과 진단 경험 등의 방향을 다룹니다. 체크되지 않은 항목은 현재 버전의 기능이 아니라 계획 의도를 나타냅니다. Issues를 통한 토론 참여를 환영합니다.",
+  "p_roadmap": "플러그인의 기능 계획과 완료 상황은 ROADMAP.md에서 체크 가능한 목록으로 관리되며, 마일스톤별로 정리되고 승인 조건이 붙어 있습니다. 16 KB 메모리 페이지 대응, OpenCV 버전 발전, 지속적 통합과 진단 경험 등의 방향을 다룹니다. 체크되지 않은 항목은 구현되지 않았습니다.",
   "text_link_roadmap": "ROADMAP.md 보기",
   "h3_release_history": "릴리스 기록",
   "h5_for_more_release_history": "더 많은 릴리스 기록",

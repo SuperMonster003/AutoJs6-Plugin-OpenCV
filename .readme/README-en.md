@@ -150,7 +150,7 @@ No. Its manifest contains no network, storage, camera, or other sensitive system
 
 #### Why OpenCV 4.8.0 instead of a newer version?
 
-The native library must match the OpenCV Java API retained by the host exactly (verified via a SHA-256 fingerprint), so the OpenCV version is locked by the contract between host and plugin. Newer OpenCV versions will follow as new variants once the host supports them; see [ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/ROADMAP.md) for progress.
+The native library must match the OpenCV Java API retained by the host exactly (verified via a SHA-256 fingerprint), so the OpenCV version is locked by the contract between host and plugin.
 
 ******
 
@@ -198,7 +198,7 @@ A single `OpenCvPluginInfoService` responds to both the `org.autojs.plugin.INFO`
 
 ******
 
-The plugin's planned capabilities and their completion status are maintained as a checkable list in ROADMAP.md, organized by milestones with acceptance criteria, covering 16 KB page size support, OpenCV version evolution, continuous integration, and diagnostics. Unchecked items are intentions rather than shipped capabilities; discussion via Issues is welcome.
+The plugin's planned capabilities and their completion status are maintained as a checkable list in ROADMAP.md, organized by milestones with acceptance criteria, covering 16 KB page size support, OpenCV version evolution, continuous integration, and diagnostics. Unchecked items were not implemented.
 
 - [View ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/ROADMAP.md)
 

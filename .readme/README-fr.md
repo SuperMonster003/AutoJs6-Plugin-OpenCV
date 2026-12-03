@@ -150,7 +150,7 @@ Non. Son manifeste ne contient aucune autorisation réseau, de stockage, d'appar
 
 #### Pourquoi OpenCV 4.8.0 plutôt qu'une version plus récente?
 
-La bibliothèque native doit correspondre exactement à l'API Java d'OpenCV conservée par l'hôte (vérification par empreinte SHA-256); la version d'OpenCV est donc verrouillée par le contrat entre l'hôte et le plugin. Des versions plus récentes d'OpenCV suivront sous forme de nouvelles variantes une fois prises en charge par l'hôte; consultez [ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/ROADMAP.md) pour suivre l'avancement.
+La bibliothèque native doit correspondre exactement à l'API Java d'OpenCV conservée par l'hôte (vérification par empreinte SHA-256); la version d'OpenCV est donc verrouillée par le contrat entre l'hôte et le plugin.
 
 ******
 
@@ -198,7 +198,7 @@ Un même service `OpenCvPluginInfoService` répond aux actions `org.autojs.plugi
 
 ******
 
-Les capacités prévues du plugin et leur état d'avancement sont tenus à jour sous forme de liste cochable dans ROADMAP.md, organisée par jalons avec des critères d'acceptation, couvrant la prise en charge des pages mémoire de 16 KB, l'évolution des versions d'OpenCV, l'intégration continue et le diagnostic. Les éléments non cochés décrivent des intentions, pas des capacités déjà livrées; la discussion via Issues est la bienvenue.
+Les capacités prévues du plugin et leur état d'avancement sont tenus à jour sous forme de liste cochable dans ROADMAP.md, organisée par jalons avec des critères d'acceptation, couvrant la prise en charge des pages mémoire de 16 KB, l'évolution des versions d'OpenCV, l'intégration continue et le diagnostic. Les éléments non cochés n'ont pas été implémentés.
 
 - [Voir ROADMAP.md](https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/ROADMAP.md)
 
