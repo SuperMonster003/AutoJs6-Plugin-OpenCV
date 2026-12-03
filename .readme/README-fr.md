@@ -210,7 +210,7 @@ Les capacités prévues du plugin et leur état d'avancement sont tenus à jour 
 
 #### v1.1.6
 
-_2026/12/03_
+_2026/12/04_
 
 - `Amélioration` Réécriture des instructions affichées dans le Centre des plugins en quatre parties: prise en main, utilisation dans les scripts, prérequis et questions fréquentes
 - `Amélioration` Remplacement des liens vers autojs6.com par leurs adresses GitHub (ce domaine expire en mars 2027)
