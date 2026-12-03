@@ -71,9 +71,9 @@ OpenCV 插件 (OpenCV Plugin) 為 AutoJs6 提供圖像處理所需的 OpenCV 4.8
 > 若插件中心未顯示該插件, 請先將 AutoJs6 升級到較新版本 (內部版本號 5280 及以上). 插件自身支援 Android 7.0 (API 24) 及以上的裝置.
 
 <p align="center">
-  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="AutoJs6 插件中心已識別 OpenCV 1.1.5, 且開關處於啓用狀態." width="480" />
+  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="AutoJs6 插件中心已識別 OpenCV 1.1.6, 且開關處於啓用狀態." width="480" />
 </p>
-<p align="center"><sub>AutoJs6 插件中心已識別 OpenCV 1.1.5, 且開關處於啓用狀態.</sub></p>
+<p align="center"><sub>AutoJs6 插件中心已識別 OpenCV 1.1.6, 且開關處於啓用狀態.</sub></p>
 
 ******
 
@@ -208,6 +208,13 @@ java api sha-256: 340976552fda3cce525021f0b072427cabf0aa1c786fb80cfc4a3a8105d90b
 
 ******
 
+#### v1.1.6
+
+_2026/12/03_
+
+- `優化` 插件中心中的使用說明重新編寫, 分為開始使用, 在腳本中使用, 運行要求與常見問題四部分
+- `優化` 指向 autojs6.com 的連結改為 GitHub 上的地址 (該域名將於 2027 年 3 月到期)
+
 #### v1.1.5
 
 _2026/10/05_
@@ -221,14 +228,6 @@ _2026/09/19_
 
 - `修復` AGP 9.1 構建時的 SDK XML v4 解析警告及 JVM 單元測試組裝任務誤觸發 APK 原生程式庫對齊檢查的問題 (共用構建外掛 1.8.3)
 - `優化` 將 compileSdk 與 targetSdk 提升到 37 (Android 17), 插件行為不受新目標版本影響
-
-#### v1.1.3
-
-_2026/09/13_
-
-- `修復` 版本日期保持統一的英文格式
-- `修復` 執行時最低宿主版本與 r28c Manifest 要求 (5280) 保持一致
-- `優化` 發佈下載檔案產生前校驗 APK 版本, 簽署與完整變體集合
 
 ##### 更多發行歷史可參閱
 

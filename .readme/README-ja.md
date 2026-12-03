@@ -71,9 +71,9 @@ OpenCV プラグイン (OpenCV Plugin) は, AutoJs6 の画像処理に必要な 
 > プラグインセンターにこのプラグインが表示されない場合は, まず AutoJs6 を新しいバージョン (内部バージョンコード 5280 以上) に更新してください. プラグイン自体は Android 7.0 (API 24) 以上の端末に対応しています.
 
 <p align="center">
-  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="AutoJs6 のプラグインセンターが OpenCV 1.1.5 を認識し, 有効状態で表示しています." width="480" />
+  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="AutoJs6 のプラグインセンターが OpenCV 1.1.6 を認識し, 有効状態で表示しています." width="480" />
 </p>
-<p align="center"><sub>AutoJs6 のプラグインセンターが OpenCV 1.1.5 を認識し, 有効状態で表示しています.</sub></p>
+<p align="center"><sub>AutoJs6 のプラグインセンターが OpenCV 1.1.6 を認識し, 有効状態で表示しています.</sub></p>
 
 ******
 
@@ -208,6 +208,13 @@ java api sha-256: 340976552fda3cce525021f0b072427cabf0aa1c786fb80cfc4a3a8105d90b
 
 ******
 
+#### v1.1.6
+
+_2026/12/03_
+
+- `改善` プラグインセンターの使い方の説明を, はじめに, スクリプトでの使い方, 動作要件, よくある質問の 4 部構成に書き直し
+- `改善` autojs6.com へのリンクを GitHub 上のアドレスに変更 (このドメインは 2027 年 3 月で期限切れ)
+
 #### v1.1.5
 
 _2026/10/05_
@@ -221,14 +228,6 @@ _2026/09/19_
 
 - `修正` 共有ビルドプラグイン 1.8.3 により, AGP 9.1 での SDK XML v4 解析警告と, JVM 単体テストの組み立て時に APK ネイティブライブラリのアラインメント検証が誤って実行される問題
 - `改善` compileSdk と targetSdk を 37 (Android 17) に引き上げ, プラグインの動作は新しいターゲットの影響を受けない
-
-#### v1.1.3
-
-_2026/09/13_
-
-- `修正` バージョン日付は英語の統一形式で表示されます
-- `修正` 実行時の最小ホストバージョンを r28c マニフェストの要件 (5280) に統一
-- `改善` ダウンロード用ファイルの作成前に, リリース APK のバージョン, 署名, バリアントの完全性を検証
 
 ##### その他のリリース履歴
 

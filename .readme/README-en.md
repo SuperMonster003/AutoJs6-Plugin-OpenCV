@@ -71,9 +71,9 @@ The plugin follows a compatibility-first division of work: the AutoJs6 host reta
 > If the plugin does not show up in the plugin center, upgrade AutoJs6 to a recent version first (internal build 5280 or above). The plugin itself supports devices running Android 7.0 (API 24) and above.
 
 <p align="center">
-  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="AutoJs6 Plugin Center recognizes OpenCV 1.1.5 and shows it enabled." width="480" />
+  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="AutoJs6 Plugin Center recognizes OpenCV 1.1.6 and shows it enabled." width="480" />
 </p>
-<p align="center"><sub>AutoJs6 Plugin Center recognizes OpenCV 1.1.5 and shows it enabled.</sub></p>
+<p align="center"><sub>AutoJs6 Plugin Center recognizes OpenCV 1.1.6 and shows it enabled.</sub></p>
 
 ******
 
@@ -208,6 +208,13 @@ The plugin's planned capabilities and their completion status are maintained as 
 
 ******
 
+#### v1.1.6
+
+_2026/12/03_
+
+- `Improvement` Rewrote the instructions shown in Plugin Center in four parts: getting started, using it in scripts, requirements and FAQ
+- `Improvement` Updated the links to autojs6.com to their GitHub addresses (the domain expires in March 2027)
+
 #### v1.1.5
 
 _2026/10/05_
@@ -221,14 +228,6 @@ _2026/09/19_
 
 - `Fix` SDK XML v4 parsing warnings with AGP 9.1 and APK native alignment checks incorrectly triggered by JVM unit-test assembly tasks, using shared build plugins 1.8.3
 - `Improvement` Raise compileSdk and targetSdk to 37 (Android 17); the plugin's behavior does not depend on the new target
-
-#### v1.1.3
-
-_2026/09/13_
-
-- `Fix` Version dates use a consistent English format
-- `Fix` Align the runtime minimum host version with the r28c manifest requirement (5280)
-- `Improvement` Validate release APK versions, signing and the complete variant set before creating download artifacts
 
 ##### For more release history
 

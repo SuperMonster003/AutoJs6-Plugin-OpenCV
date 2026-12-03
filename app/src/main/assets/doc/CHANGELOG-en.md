@@ -4,6 +4,13 @@
 
 ******
 
+# v1.1.6
+
+###### 2026/12/03
+
+* `Improvement` Rewrote the instructions shown in Plugin Center in four parts: getting started, using it in scripts, requirements and FAQ
+* `Improvement` Updated the links to autojs6.com to their GitHub addresses (the domain expires in March 2027)
+
 # v1.1.5
 
 ###### 2026/10/05

@@ -71,9 +71,9 @@ OpenCV 外掛 (OpenCV Plugin) 為 AutoJs6 提供影像處理所需的 OpenCV 4.8
 > 若外掛中心未顯示該外掛, 請先將 AutoJs6 升級到較新版本 (內部版本號 5280 及以上). 外掛自身支援 Android 7.0 (API 24) 及以上的裝置.
 
 <p align="center">
-  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="AutoJs6 外掛中心已識別 OpenCV 1.1.5, 且開關處於啟用狀態." width="480" />
+  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="AutoJs6 外掛中心已識別 OpenCV 1.1.6, 且開關處於啟用狀態." width="480" />
 </p>
-<p align="center"><sub>AutoJs6 外掛中心已識別 OpenCV 1.1.5, 且開關處於啟用狀態.</sub></p>
+<p align="center"><sub>AutoJs6 外掛中心已識別 OpenCV 1.1.6, 且開關處於啟用狀態.</sub></p>
 
 ******
 
@@ -208,6 +208,13 @@ java api sha-256: 340976552fda3cce525021f0b072427cabf0aa1c786fb80cfc4a3a8105d90b
 
 ******
 
+#### v1.1.6
+
+_2026/12/03_
+
+- `改善` 外掛中心中的使用說明重新撰寫, 分為開始使用, 在指令碼中使用, 執行需求與常見問題四部分
+- `改善` 指向 autojs6.com 的連結改為 GitHub 上的網址 (該網域將於 2027 年 3 月到期)
+
 #### v1.1.5
 
 _2026/10/05_
@@ -221,14 +228,6 @@ _2026/09/19_
 
 - `修正` AGP 9.1 建置時的 SDK XML v4 解析警告及 JVM 單元測試組裝工作誤觸發 APK 原生程式庫對齊檢查的問題 (共用建置外掛 1.8.3)
 - `改善` 將 compileSdk 與 targetSdk 提升到 37 (Android 17), 外掛程式行為不受新目標版本影響
-
-#### v1.1.3
-
-_2026/09/13_
-
-- `修正` 版本日期保持統一的英文格式
-- `修正` 執行時最低宿主版本與 r28c Manifest 要求 (5280) 保持一致
-- `改善` 發行下載檔案產生前驗證 APK 版本, 簽章與完整變體集合
 
 ##### 更多發行記錄可參閱
 

@@ -71,9 +71,9 @@ El plugin sigue un reparto de tareas que prioriza la compatibilidad: el host Aut
 > Si el plugin no aparece en el centro de plugins, actualice primero AutoJs6 a una versión reciente (compilación interna 5280 o superior). El propio plugin es compatible con dispositivos con Android 7.0 (API 24) o superior.
 
 <p align="center">
-  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="El centro de complementos de AutoJs6 reconoce OpenCV 1.1.5 y lo muestra habilitado." width="480" />
+  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="El centro de complementos de AutoJs6 reconoce OpenCV 1.1.6 y lo muestra habilitado." width="480" />
 </p>
-<p align="center"><sub>El centro de complementos de AutoJs6 reconoce OpenCV 1.1.5 y lo muestra habilitado.</sub></p>
+<p align="center"><sub>El centro de complementos de AutoJs6 reconoce OpenCV 1.1.6 y lo muestra habilitado.</sub></p>
 
 ******
 
@@ -208,6 +208,13 @@ Las capacidades previstas del plugin y su grado de avance se mantienen como una 
 
 ******
 
+#### v1.1.6
+
+_2026/12/03_
+
+- `Mejora` Se reescribieron las instrucciones del Centro de plugins en cuatro partes: primeros pasos, uso en scripts, requisitos y preguntas frecuentes
+- `Mejora` Se reemplazaron los enlaces a autojs6.com por sus direcciones en GitHub (el dominio caduca en marzo de 2027)
+
 #### v1.1.5
 
 _2026/10/05_
@@ -221,14 +228,6 @@ _2026/09/19_
 
 - `Corrección` Advertencias de lectura de SDK XML v4 con AGP 9.1 y comprobaciones de alineación nativa de APK activadas por error al ensamblar pruebas unitarias JVM, mediante los plugins de compilación compartidos 1.8.3
 - `Mejora` compileSdk y targetSdk suben a 37 (Android 17); el comportamiento del plugin no depende del nuevo objetivo
-
-#### v1.1.3
-
-_2026/09/13_
-
-- `Corrección` Las fechas de versión mantienen un formato uniforme en inglés
-- `Corrección` Alinear la versión mínima del host en ejecución con el requisito del manifiesto r28c (5280)
-- `Mejora` Validación de las versiones, firmas y variantes completas de los APK antes de crear los archivos de descarga
 
 ##### Para ver más historial de versiones
 

@@ -71,9 +71,9 @@ Le plugin suit une répartition des rôles privilégiant la compatibilité: l'h�
 > Si le plugin n'apparaît pas dans le centre de plugins, mettez d'abord AutoJs6 à jour vers une version récente (build interne 5280 ou ultérieur). Le plugin lui-même prend en charge les appareils sous Android 7.0 (API 24) et versions ultérieures.
 
 <p align="center">
-  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="Le centre de plugins d'AutoJs6 reconnaît OpenCV 1.1.5 et l'affiche comme activé." width="480" />
+  <img src="https://github.com/SuperMonster003/AutoJs6-Plugin-OpenCV/blob/master/docs/images/screenshots/plugin-center-enabled.png?raw=true" alt="Le centre de plugins d'AutoJs6 reconnaît OpenCV 1.1.6 et l'affiche comme activé." width="480" />
 </p>
-<p align="center"><sub>Le centre de plugins d'AutoJs6 reconnaît OpenCV 1.1.5 et l'affiche comme activé.</sub></p>
+<p align="center"><sub>Le centre de plugins d'AutoJs6 reconnaît OpenCV 1.1.6 et l'affiche comme activé.</sub></p>
 
 ******
 
@@ -208,6 +208,13 @@ Les capacités prévues du plugin et leur état d'avancement sont tenus à jour 
 
 ******
 
+#### v1.1.6
+
+_2026/12/03_
+
+- `Amélioration` Réécriture des instructions affichées dans le Centre des plugins en quatre parties: prise en main, utilisation dans les scripts, prérequis et questions fréquentes
+- `Amélioration` Remplacement des liens vers autojs6.com par leurs adresses GitHub (ce domaine expire en mars 2027)
+
 #### v1.1.5
 
 _2026/10/05_
@@ -221,14 +228,6 @@ _2026/09/19_
 
 - `Correctif` Avertissements de lecture SDK XML v4 avec AGP 9.1 et contrôles d'alignement natif des APK déclenchés par erreur lors de l'assemblage des tests unitaires JVM, avec les plugins de compilation partagés 1.8.3
 - `Amélioration` compileSdk et targetSdk passent à 37 (Android 17) ; le comportement du plugin ne dépend pas de la nouvelle cible
-
-#### v1.1.3
-
-_2026/09/13_
-
-- `Correctif` Les dates de version utilisent un format anglais uniforme
-- `Correctif` Aligner la version minimale de l'hôte à l'exécution sur le manifeste r28c (5280)
-- `Amélioration` Validation des versions, signatures et variantes complètes des APK avant la création des fichiers à télécharger
 
 ##### Pour plus d'historique des versions
 
